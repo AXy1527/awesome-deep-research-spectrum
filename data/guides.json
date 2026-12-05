@@ -38,7 +38,9 @@
       "frames",
       "sealqa",
       "alce"
-    ]
+    ],
+    "homepage_intro": "The starting point connects a retriever to a generator through a predetermined retrieval schedule. RAG combines retrieved passages with generation; REALM and Atlas explore retrieval-augmented learning, while FiD combines evidence from multiple passages in the decoder. A stronger retriever or a larger index can improve the evidence available without giving the model authority to decide a new sequence of research actions.",
+    "homepage_distinction": "**Boundary to keep in view:** fixed control is the important distinction here. GraphRAG's global summaries can support broader answers than a snippet, so its fixed-control configuration should not be read as proof that every GraphRAG output has L0 granularity."
   },
   "l1": {
     "title": "L1 · Workflow search",
@@ -100,7 +102,9 @@
       "sealqa",
       "simpleqa",
       "deepplanning"
-    ]
+    ],
+    "homepage_intro": "An authored workflow decomposes the question, alternates retrieval with reasoning, revises a query, or reviews conflicting evidence. Its answer aggregates information over several steps. Self-ask and IRCoT expose this interleaving; routing, critique, and query-refinement methods improve individual decisions inside the workflow. Branching interpretations and evidence review can broaden coverage while the overall procedure remains specified by the designer.",
+    "homepage_distinction": "**What changes at the next boundary?** Training a retriever, a confidence signal, or a router alone does not establish an end-to-end learned retrieval policy. The assignment depends on how the system's decisions are produced, not simply on whether some component was trained."
   },
   "boundary": {
     "title": "L1/L2 · Prompted decision makers",
@@ -134,7 +138,9 @@
       "browsergym",
       "visualwebarena",
       "frames"
-    ]
+    ],
+    "homepage_intro": "Prompted agents can choose tools and issue new searches during inference. ReAct interleaves reasoning and action, Search-o1 integrates search into a reasoning process, and Open Deep Search combines search tools with prompted control. These systems make adaptive decisions, but that fact alone does not demonstrate that the retrieval decision policy was learned end to end.",
+    "homepage_distinction": "**Why keep a separate group?** These are the survey's L1/L2 boundary cases, not a sixth level. Inspect the cited configuration and training evidence before calling a prompted decision maker L2."
   },
   "l2": {
     "title": "L2 · Agentic DeepSearch",
@@ -222,7 +228,9 @@
       "deepsearchqa",
       "assistantbench",
       "agentdojo"
-    ]
+    ],
+    "homepage_intro": "At L2, a learned policy decides whether, when, and what to retrieve in pursuit of an evidence-grounded answer. Search-R1, R1-Searcher, and ReSearch integrate retrieval with policy learning. Other systems isolate query construction, knowledge-boundary decisions, difficulty-adaptive effort, or training in simulated search environments. The central capability is reliable information seeking over a multi-step trajectory; the useful result is an answer supported by the evidence collected.",
+    "homepage_distinction": "**Training route and level are different questions.** Supervised learning, reinforcement learning, or distillation can produce the relevant policy. OpenSeeker illustrates an SFT-based route; a result on one browsing benchmark does not establish that the same recipe replaces RL across environments or tasks."
   },
   "l3": {
     "title": "L3 · Reports and DeepResearch",
@@ -287,7 +295,9 @@
       "deepsynth",
       "alce",
       "factscore"
-    ]
+    ],
+    "homepage_intro": "The product becomes a coherent research report. A system must decide what the report should cover, gather evidence across subtopics, revise an outline, maintain state over a long investigation, and reconcile sources when drafting. STORM and AutoSurvey show how an authored workflow can support report-level synthesis; other systems interleave research, evolving outlines, and writing. Scientific-answer and survey-generation frameworks are included with their task-specific role notes.",
+    "homepage_distinction": "**Report generation does not by itself prove learned control.** The survey distinguishes workflow-orchestrated L3w from policy-driven L3p systems. A dynamic outline is evidence of adaptive planning, but the training record is still needed to establish a learned policy. Individual guide entries explain configuration-dependent assignments."
   },
   "l4": {
     "title": "L4 · Scientific investigation and discovery",
@@ -360,6 +370,8 @@
       "astabench",
       "agentharm",
       "agentsafetybench"
-    ]
+    ],
+    "homepage_intro": "The intended product is a tested new-knowledge claim, supported by a cycle of hypothesis formation, experiment design, execution, analysis, and revision. Computational scientists, laboratory assistants, hypothesis generators, and research communities address different portions of this cycle. Useful progress includes making an experiment executable, seeking evidence against an idea, and retaining failed as well as successful investigations for later work.",
+    "homepage_distinction": "**The evidence bar rises with the claim.** A novel-sounding idea, reproduced result, simulated discovery, and externally validated finding are different outcomes. This group includes complete workflows and scientific components; inclusion is not certification of an autonomous scientist. The guide records each contribution's role, and authored L4w workflows remain distinct from learned control."
   }
 }

@@ -220,6 +220,18 @@ The following groups indicate evaluation targets rather than exclusive system le
     for group, guide in guides.items():
         n = sum(p['group']==group for p in papers)
         systems.append(f"| [{guide['title']}](docs/level-{group}.md) | {guide['output']} | {guide['question']} | {n} |")
+    by_id = {p['id']: p for p in papers}
+    for group, guide in guides.items():
+        systems.extend(['', f"### {guide['title']}", '', guide['homepage_intro'], ''])
+        for family in guide['families']:
+            entries = []
+            for ident in family['ids']:
+                p = by_id[ident]
+                extended = ' †' if p['origin'] == 'community-update' else ''
+                entries.append(f"[{p['name']}](docs/catalog.md#{ident}){extended}")
+            systems.append(f"- **{family['title']}:** " + ' · '.join(entries) + '.')
+        systems.extend(['', guide['homepage_distinction'], '',
+                        f"[Methods, individual system descriptions, and evaluation →](docs/level-{group}.md)"])
     n_code = sum(bool(p['code_url']) for p in papers)
     n_checked = sum(p['link_status'] == 'verified' for p in papers)
     dates = sorted({p['verified_on'] for p in papers if p['verified_on']})

@@ -6,10 +6,10 @@
 
 | Path | Purpose |
 | --- | --- |
-| `README.md` | Compact entry point with Figure 1, level navigation, and citation |
+| `README.md` | Standalone overview of all survey chapters, Figure 1, complete level-group lists, and citation |
 | `README.zh-CN.md` | Chinese introduction and navigation |
 | `data/papers.json` | Single source of truth for catalog entries |
-| `data/guides.json` | Complete level-group families, related methods, and benchmark associations |
+| `data/guides.json` | Complete level-group families, homepage explanations, related methods, and benchmark associations |
 | `content/*.md` | Editable explanations and comparison guidance rendered into the chapter pages |
 | `docs/levels.md`, `docs/level-*.md` | Generated complete system lists and detailed level guides |
 | `docs/catalog.md` | Generated complete catalog, one section per entry |
@@ -41,7 +41,9 @@ python3 scripts/validate.py
 
 Do not edit generated catalog pages directly. Edit method descriptions in `data/papers.json`, family assignments in `data/guides.json`, and chapter explanations in `content/*.md`. Fragment links are relative to their rendered destination in `docs/`. Every system assigned to a level group must appear in that group's families exactly once; validation checks this to prevent silent omissions.
 
-The script rewrites its generated pages and the `SYSTEMS`/`STATS` blocks in the README. The homepage block is a compact navigation table; the complete lists live in the level guides. Other README text remains editable. Validation also enforces Figure 1 as the homepage's only main artwork. Figures 2–5 appear in their corresponding capability sections.
+The script rewrites its generated pages and the `SYSTEMS`/`STATS` blocks in the README. The `SYSTEMS` block contains the overview table, each level's `homepage_intro` and `homepage_distinction` from `data/guides.json`, and all indexed systems organized by their existing method families. Extended entries carry a dagger marker on the homepage. Detailed individual descriptions remain in the level guides. Other README text remains editable.
+
+Keep the homepage independently readable: it covers the survey's motivation, spectrum, four capabilities and their composition, optimization, datasets/environments/evaluation, challenges, future directions, and conclusions. Chapter links expand those explanations rather than replacing them. Validation enforces Figure 1 as the homepage's only main artwork; Figures 2–5 appear in their corresponding capability sections.
 
 ## Figure assets
 

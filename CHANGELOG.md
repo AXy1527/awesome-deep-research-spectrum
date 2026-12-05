@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-05 — A complete survey overview on the homepage
+
+- Expanded the homepage into eight substantive sections matching the survey: motivation, spectrum, capabilities, optimization, datasets and evaluation, challenges, future directions, and conclusions.
+- Restored every indexed level-group system to the homepage, grouped by method family, with level explanations and classification boundaries. These lists now regenerate from the same metadata as the detailed guides.
+- Kept Figure 1 as the only main homepage image and retained Figures 2–5 in their corresponding capability chapters.
+- Added a matching Chinese overview and updated maintenance guidance. Detailed chapters and the 204-resource catalog remain available for deeper reading.
+
 ## 2026-12-05 — Complete level guides and a simpler homepage
 
 - Made the survey's Figure 1 the sole homepage artwork; kept Figures 2–5 in their corresponding capability sections and retained the original PDF gallery.
