@@ -22,7 +22,7 @@ The supplied artwork precedes some final copyediting, so wording and abbreviatio
 
 Read the staircase as a progression of typical outputs and planning horizons. The three starred transitions highlight selected bottlenecks, not every adjacent transition. A higher level does not automatically establish learned control: authored workflows can produce L3 reports and support L4 research.
 
-[Classification rules](taxonomy.md) · [Representative systems](../README.md#representative-systems)
+[Classification rules](taxonomy.md) · [Complete level guides](levels.md)
 
 <a id="figure-2"></a>
 

@@ -1,0 +1,365 @@
+{
+  "l0": {
+    "title": "L0 · Static retrieval",
+    "output": "Snippet / retrieved answer",
+    "question": "How are evidence retrieval and generation connected?",
+    "families": [
+      {
+        "title": "Retrieval-augmented models",
+        "ids": [
+          "rag2020",
+          "realm",
+          "fid",
+          "atlas"
+        ]
+      },
+      {
+        "title": "Corpus structure and global retrieval",
+        "ids": [
+          "graphrag"
+        ]
+      }
+    ],
+    "related": [
+      "dpr",
+      "contriever",
+      "hyde",
+      "query2doc",
+      "rankgpt",
+      "raptor",
+      "lightrag",
+      "hipporag",
+      "hipporag2",
+      "memorag"
+    ],
+    "benchmarks": [
+      "simpleqa",
+      "multihoprag",
+      "frames",
+      "sealqa",
+      "alce"
+    ]
+  },
+  "l1": {
+    "title": "L1 · Workflow search",
+    "output": "Aggregated answer",
+    "question": "How does an authored workflow decompose, retrieve, and revise?",
+    "families": [
+      {
+        "title": "Decomposition, interleaving, and consolidation",
+        "ids": [
+          "selfask",
+          "ircot",
+          "iterretgen",
+          "dsp",
+          "chainofknowledge",
+          "resp"
+        ]
+      },
+      {
+        "title": "Retrieval signals, routing, and query refinement",
+        "ids": [
+          "flare",
+          "selfrag",
+          "adaptiverag",
+          "crag",
+          "rqrag",
+          "dragin"
+        ]
+      },
+      {
+        "title": "Branching interpretations and evidence review",
+        "ids": [
+          "treeofclarifications",
+          "treeofreviews",
+          "fairrag2"
+        ]
+      }
+    ],
+    "related": [
+      "leasttomost",
+      "decomposedprompting",
+      "planandsolve",
+      "stepback",
+      "rewoo",
+      "dspy",
+      "hyde",
+      "query2doc",
+      "selfrefine",
+      "cove",
+      "tot",
+      "ragstar",
+      "deeprag",
+      "adapt",
+      "lats",
+      "llmcompiler"
+    ],
+    "benchmarks": [
+      "multihoprag",
+      "frames",
+      "sealqa",
+      "simpleqa",
+      "deepplanning"
+    ]
+  },
+  "boundary": {
+    "title": "L1/L2 · Prompted decision makers",
+    "output": "Evidence-seeking answer",
+    "question": "Which decisions are made during inference, and which policy was trained?",
+    "families": [
+      {
+        "title": "Reasoning and acting with prompted control",
+        "ids": [
+          "react",
+          "searcho1",
+          "opendeepsearch"
+        ]
+      }
+    ],
+    "related": [
+      "tot",
+      "lats",
+      "adapt",
+      "rewoo",
+      "reflexion",
+      "dspy",
+      "autogen",
+      "metagpt",
+      "manusearch",
+      "webvoyager"
+    ],
+    "benchmarks": [
+      "gaia",
+      "webarena",
+      "browsergym",
+      "visualwebarena",
+      "frames"
+    ]
+  },
+  "l2": {
+    "title": "L2 · Agentic DeepSearch",
+    "output": "Evidence-grounded answer",
+    "question": "How is the retrieval decision learned, and when is more search useful?",
+    "families": [
+      {
+        "title": "Learning to reason and search",
+        "ids": [
+          "webgpt",
+          "searchr1",
+          "r1searcher",
+          "research",
+          "zerosearch"
+        ]
+      },
+      {
+        "title": "Query quality and adaptive search effort",
+        "ids": [
+          "deepretrieval",
+          "iker",
+          "deepdiver"
+        ]
+      },
+      {
+        "title": "Long-horizon browsing and difficult-task synthesis",
+        "ids": [
+          "webdance",
+          "websailor",
+          "websailorv2",
+          "deepdive",
+          "webexplorer"
+        ]
+      },
+      {
+        "title": "Data efficiency, compact agents, and verification",
+        "ids": [
+          "openseeker",
+          "marcodr",
+          "drvenus",
+          "agentcpm",
+          "redsearcher"
+        ]
+      },
+      {
+        "title": "Interaction scaling and the report boundary",
+        "ids": [
+          "mirothinker"
+        ]
+      }
+    ],
+    "related": [
+      "deepresearcher",
+      "asearcher",
+      "resum",
+      "agentfold",
+      "manusearch",
+      "webwatcher",
+      "webshaper",
+      "agentfrontier",
+      "envscaling",
+      "webleaper",
+      "stepsearch",
+      "repurposing",
+      "browseconf",
+      "offseeker",
+      "openseekerv2",
+      "evolvesearch",
+      "iterresearch",
+      "agentgymrl",
+      "agentlightning",
+      "ragen",
+      "toolrl"
+    ],
+    "benchmarks": [
+      "browsecomp",
+      "browsecompzh",
+      "browsecompplus",
+      "webwalkerqa",
+      "gaia",
+      "hle",
+      "xbenchds",
+      "infodeepseek",
+      "sealqa",
+      "deepsearchqa",
+      "assistantbench",
+      "agentdojo"
+    ]
+  },
+  "l3": {
+    "title": "L3 · Reports and DeepResearch",
+    "output": "Coherent research report",
+    "question": "How are broad evidence gathering and document-wide synthesis coordinated?",
+    "families": [
+      {
+        "title": "Outlines, section writing, and user-guided research",
+        "ids": [
+          "storm",
+          "costorm",
+          "autosurvey",
+          "surveyx",
+          "surveyforge",
+          "surveygen"
+        ]
+      },
+      {
+        "title": "Scholarly evidence and citation-backed synthesis",
+        "ids": [
+          "openscholar",
+          "paperqa2"
+        ]
+      },
+      {
+        "title": "Interleaved investigation and evolving reports",
+        "ids": [
+          "webthinker",
+          "webweaver",
+          "webresearcher",
+          "team2025tongyi"
+        ]
+      }
+    ],
+    "related": [
+      "longwriter",
+      "longcite",
+      "safe",
+      "cove",
+      "rarr",
+      "deepreporter",
+      "doc2ppt",
+      "paper2poster",
+      "resum",
+      "agentfold",
+      "memgpt",
+      "amem",
+      "manusearch",
+      "autogen",
+      "llmcompiler"
+    ],
+    "benchmarks": [
+      "deepresearchbench",
+      "deepresearchbench2",
+      "reportbench",
+      "researchrubrics",
+      "researcherbench",
+      "livedrbench",
+      "liveresearchbench",
+      "deer",
+      "deepsyntheval",
+      "deepsynth",
+      "alce",
+      "factscore"
+    ]
+  },
+  "l4": {
+    "title": "L4 · Scientific investigation and discovery",
+    "output": "Tested new-knowledge claim",
+    "question": "Which parts of an idea–experiment–revision cycle are demonstrated?",
+    "families": [
+      {
+        "title": "Integrated computational research workflows",
+        "ids": [
+          "aiscientist",
+          "aiscientistv2",
+          "agentlab",
+          "mlrcopilot",
+          "airesearcher",
+          "kosmos",
+          "era"
+        ]
+      },
+      {
+        "title": "Hypothesis generation, critique, and falsification",
+        "ids": [
+          "aicoscientist",
+          "researchagent",
+          "moosechem",
+          "virsci",
+          "popper"
+        ]
+      },
+      {
+        "title": "Domain tools, laboratory work, and human collaboration",
+        "ids": [
+          "coscientist",
+          "chemcrow",
+          "biomni",
+          "robin",
+          "labos",
+          "stella"
+        ]
+      },
+      {
+        "title": "Shared research experience and evolving teams",
+        "ids": [
+          "agentrxiv",
+          "researchtown",
+          "evoscientist"
+        ]
+      }
+    ],
+    "related": [
+      "reasoningbank",
+      "reflexion",
+      "memgpt",
+      "amem",
+      "memagent",
+      "autogen",
+      "metagpt",
+      "scienceagentsvision",
+      "selfevolving"
+    ],
+    "benchmarks": [
+      "aiideabench",
+      "discoverybench",
+      "discoveryworld",
+      "mlagentbench",
+      "scienceagentbench",
+      "paperbench",
+      "corebench",
+      "mlebench",
+      "rebench",
+      "astabench",
+      "agentharm",
+      "agentsafetybench"
+    ]
+  }
+}

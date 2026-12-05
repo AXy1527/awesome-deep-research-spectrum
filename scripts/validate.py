@@ -99,6 +99,28 @@ def main():
         print('\n'.join(errors), file=sys.stderr)
         raise SystemExit(1)
 
+    guides = json.loads((ROOT / 'data/guides.json').read_text())
+    by_id = {p['id']: p for p in papers}
+    if set(guides) != {'l0','l1','boundary','l2','l3','l4'}:
+        errors.append('Level guides must cover L0–L4 and the prompted boundary group')
+    for group, guide in guides.items():
+        family_ids = [i for family in guide['families'] for i in family['ids']]
+        if len(family_ids) != len(set(family_ids)):
+            errors.append(f'{group}: duplicate system in method families')
+        if set(family_ids) != {p['id'] for p in papers if p['group']==group}:
+            errors.append(f'{group}: method families must include every system in the group exactly once')
+        for field in ('related','benchmarks'):
+            if len(guide[field]) != len(set(guide[field])):
+                errors.append(f'{group}: duplicate {field} reference')
+            for ident in guide[field]:
+                if ident not in by_id:
+                    errors.append(f'{group}: unknown {field} reference {ident}')
+                elif field=='benchmarks' and by_id[ident]['group']!='benchmarks':
+                    errors.append(f'{group}: {ident} is not a benchmark entry')
+    if errors:
+        print('\n'.join(errors), file=sys.stderr)
+        raise SystemExit(1)
+
     for path, expected in outputs(papers).items():
         if not path.exists() or path.read_text() != expected:
             errors.append(f'{path.relative_to(ROOT)}: generated file is stale')
@@ -111,7 +133,10 @@ def main():
             if urlsplit(target).scheme or target.startswith('//'):
                 continue
             rel, _, anchor = target.partition('#')
-            destination = (path.parent / rel).resolve() if rel else path
+            # Editorial fragments render within docs/, so their relative links
+            # have the same destination as in the generated guide.
+            link_base = ROOT / 'docs' if path.parent == ROOT / 'content' else path.parent
+            destination = (link_base / rel).resolve() if rel else path
             try:
                 destination.relative_to(ROOT)
             except ValueError:
@@ -123,6 +148,9 @@ def main():
                 errors.append(f'{path.name}: missing anchor {target}')
 
     readme = (ROOT / 'README.md').read_text()
+    displayed_figures = re.findall(r'!\[[^\]]*\]\((assets/[^)]+)\)', readme)
+    if displayed_figures != ['assets/paper/fig01-spectrum.png']:
+        errors.append('Homepage must display only Figure 1 as its main artwork')
     manifest_path = ROOT/'assets/paper/manifest.json'
     if manifest_path.exists():
         manifest=json.loads(manifest_path.read_text())

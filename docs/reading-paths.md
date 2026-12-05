@@ -4,6 +4,8 @@
 
 Use these routes to connect the survey's questions to a wider literature. Each route starts with an anchor from the survey and introduces complementary work. **Extended reading** means a work is outside the published survey, including both earlier foundations and later publications; it is not an assertion that all additions are recent. The catalog records coverage and year conventions for each entry.
 
+For complete system lists, use the six [level guides](levels.md). The routes here are thematic sequences through the literature; the capability and benchmark indexes retain every tagged entry. For implementation-oriented reading, continue to [building and comparing a research system](system-design.md).
+
 <a id="planning"></a>
 
 ## 1. Planning and task control · Section 3.2
@@ -16,6 +18,8 @@ Use these routes to connect the survey's questions to a wider literature. Each r
 
 Compare the plan representation, replanning trigger, execution dependencies, and resource budget. A better search strategy need not imply that the policy was trained end to end.
 
+**Broaden the comparison:** [Tree of Thoughts](catalog.md#tot), [Tree of Reviews](catalog.md#treeofreviews), and [RAG-Star](catalog.md#ragstar) use different units and feedback for branching search. [AutoGen](catalog.md#autogen) and [MetaGPT](catalog.md#metagpt) provide orchestration perspectives; they are infrastructure rather than standalone level assignments.
+
 <a id="acquisition"></a>
 
 ## 2. Information acquisition and grounding · Section 3.3
@@ -27,6 +31,8 @@ Compare the plan representation, replanning trigger, execution dependencies, and
 - **Visual interaction:** [WebVoyager](catalog.md#webvoyager) connects screenshots to browser actions. [BrowserGym](catalog.md#browsergym) helps compare web agents under a shared environment interface.
 
 Evaluate evidence recall and support separately from final-answer accuracy. Compare index construction and updates as well as query-time cost; retrieval infrastructure and learned retrieval control are different design decisions.
+
+**Foundations now included:** [DPR](catalog.md#dpr), [Contriever](catalog.md#contriever), [REALM](catalog.md#realm), [FiD](catalog.md#fid), and [Atlas](catalog.md#atlas) explain the retriever and reader interfaces. [HyDE](catalog.md#hyde), [Query2doc](catalog.md#query2doc), and [RankGPT](catalog.md#rankgpt) act at different points in query formation and evidence selection.
 
 <a id="memory"></a>
 
@@ -51,6 +57,8 @@ Use conversational benchmarks as component tests. A research-memory evaluation a
 - **Test the capability:** [ALCE](catalog.md#alce) evaluates citation quality; [FActScore](catalog.md#factscore) checks atomic factual support; [DEEPSYNTH](catalog.md#deepsynth) requires cross-source synthesis and verifiable conclusions; [DeepSynth-Eval](catalog.md#deepsyntheval) isolates survey-writing synthesis with oracle contexts.
 
 Distinguish retrieval coverage, claim support, citation completeness, organization, and novelty. In particular, **DEEPSYNTH and DeepSynth-Eval are different benchmarks**: the former evaluates multi-source information synthesis, while the latter isolates consolidation in survey writing.
+
+**Broaden report synthesis:** compare [Co-STORM](catalog.md#costorm), [SurveyForge](catalog.md#surveyforge), [SurveyGen / QUAL-SG](catalog.md#surveygen), and [WebResearcher](catalog.md#webresearcher) for user participation, outline construction, source quality, and evolving report state. [LongWriter](catalog.md#longwriter) and [LongCite](catalog.md#longcite) isolate output length and citation capabilities.
 
 <a id="training"></a>
 
@@ -91,6 +99,8 @@ These are complementary targets, not interchangeable scores. Use the [evaluation
 - **Broader perspective:** [Autonomous Agents for Scientific Discovery](catalog.md#scienceagentsvision) examines coordination among human scientists, language, code, and physical processes.
 
 Separate the architecture from its discovery claims. Record human intervention, experiment execution, validation, and reproducibility; scientific reports, useful hypotheses, and verified new knowledge are different outcomes.
+
+**Broaden the workflow comparison:** [ResearchAgent](catalog.md#researchagent) and [VirSci](catalog.md#virsci) focus on ideas; [Agent Laboratory](catalog.md#agentlab) and [AI-Researcher](catalog.md#airesearcher) integrate execution; [Biomni](catalog.md#biomni) and [ChemCrow](catalog.md#chemcrow) organize domain tools; [LabOS](catalog.md#labos) emphasizes a shared laboratory workspace. [EvoScientist](catalog.md#evoscientist) connects persistent experience to both ideation and experimentation.
 
 <a id="safety"></a>
 

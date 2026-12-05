@@ -6,15 +6,19 @@
 
 | Path | Purpose |
 | --- | --- |
-| `README.md` | English entry point, spectrum, selected systems, and citation |
+| `README.md` | Compact entry point with Figure 1, level navigation, and citation |
 | `README.zh-CN.md` | Chinese introduction and navigation |
 | `data/papers.json` | Single source of truth for catalog entries |
+| `data/guides.json` | Complete level-group families, related methods, and benchmark associations |
+| `content/*.md` | Editable explanations and comparison guidance rendered into the chapter pages |
+| `docs/levels.md`, `docs/level-*.md` | Generated complete system lists and detailed level guides |
 | `docs/catalog.md` | Generated complete catalog, one section per entry |
 | `docs/capabilities.md` | Generated capability index |
 | `docs/optimization.md` | Generated optimization index |
 | `docs/evaluation.md` | Generated benchmark index and evaluation guidance |
 | `docs/taxonomy.md` | Assignment rules and boundary cases |
 | `docs/research-directions.md` | Research questions and possible evaluation targets |
+| `docs/system-design.md` | Component interfaces, experimental comparisons, and reporting practices |
 | `docs/reading-paths.md` | Curated chapter-by-chapter routes beyond the survey |
 | `docs/updates.md` | Generated additions, with extended reading and survey backfills distinguished |
 | `docs/figures.md` | Figure gallery, reading notes, and source-version caveats |
@@ -35,7 +39,9 @@ python3 scripts/build_catalog.py
 python3 scripts/validate.py
 ```
 
-Do not edit generated catalog pages directly. The script rewrites only its own generated pages and the `SYSTEMS`/`STATS` blocks in the README. Other README text remains editable.
+Do not edit generated catalog pages directly. Edit method descriptions in `data/papers.json`, family assignments in `data/guides.json`, and chapter explanations in `content/*.md`. Fragment links are relative to their rendered destination in `docs/`. Every system assigned to a level group must appear in that group's families exactly once; validation checks this to prevent silent omissions.
+
+The script rewrites its generated pages and the `SYSTEMS`/`STATS` blocks in the README. The homepage block is a compact navigation table; the complete lists live in the level guides. Other README text remains editable. Validation also enforces Figure 1 as the homepage's only main artwork. Figures 2–5 appear in their corresponding capability sections.
 
 ## Figure assets
 

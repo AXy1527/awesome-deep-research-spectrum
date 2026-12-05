@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-05 — Complete level guides and a simpler homepage
+
+- Made the survey's Figure 1 the sole homepage artwork; kept Figures 2–5 in their corresponding capability sections and retained the original PDF gallery.
+- Replaced the representative-system homepage list with six detailed guides covering every currently indexed L0–L4 system and prompted boundary case, grouped by method family.
+- Expanded the catalog from 130 to 204 resources: 69 survey and supplementary-material backfills plus 5 extended readings. Checked all 74 new primary sources and 22 additional repository entries.
+- Expanded 36 existing system descriptions and added mechanism-focused descriptions for the new entries, including configuration and evidence limitations where needed.
+- Added substantive explanations and comparison questions to five capability sections and six optimization sections, plus evaluation diagnostics and a system design guide.
+- Added concrete experimental suggestions to the research agenda, synchronized Chinese navigation, and linked each catalog record to relevant level guides.
+- Added complete-family coverage checks, guide-reference validation, and a single-main-figure homepage check. Editorial chapter text now lives in `content/`.
+
 ## 2026-12-05 — Figures and expanded reading
 
 - Added the authors' five standalone figure PDFs unchanged, full-page 2200-pixel previews, a gallery, attribution, and source checksums.
@@ -18,4 +28,4 @@
 - Added capability, optimization, and evaluation indexes plus an expanded research agenda.
 - Added English and Chinese entry points, citation files, contribution templates, and validation scripts.
 
-The catalog is a selected companion collection. Later community additions will be identified separately from the published survey's coverage.
+The catalog is an expanding companion collection. All currently indexed systems appear in their level guides; extended readings remain distinguished from the published survey's coverage.
