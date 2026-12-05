@@ -1,0 +1,52 @@
+[
+  {
+    "figure": 1,
+    "title": "Deep research autonomy spectrum",
+    "source_filename": "survey-1.pdf",
+    "pdf": "fig01-spectrum.pdf",
+    "preview": "fig01-spectrum.png",
+    "sha256": "9eb3a35da603e2a9752bd972481cb3ac7887eef9ea8c4df6b8a2b31cd334cb63",
+    "preview_width": 2200,
+    "preview_height": 1024
+  },
+  {
+    "figure": 2,
+    "title": "Planning and task control",
+    "source_filename": "survey-2-1.pdf",
+    "pdf": "fig02-planning.pdf",
+    "preview": "fig02-planning.png",
+    "sha256": "f03e73f50026a42f1d5847ebfca5510b3937863c303acde62c488ab33531f79d",
+    "preview_width": 2200,
+    "preview_height": 1205
+  },
+  {
+    "figure": 3,
+    "title": "Information acquisition and grounding",
+    "source_filename": "survey-3-3.pdf",
+    "pdf": "fig03-acquisition.pdf",
+    "preview": "fig03-acquisition.png",
+    "sha256": "e41c3bb11de76f3b3c87478b38780868bf2fa6193f3d686d425d1c9980a99173",
+    "preview_width": 2200,
+    "preview_height": 1206
+  },
+  {
+    "figure": 4,
+    "title": "Memory and context management",
+    "source_filename": "survey-4-2.pdf",
+    "pdf": "fig04-memory.pdf",
+    "preview": "fig04-memory.png",
+    "sha256": "3c1eda471b5384cb54df7b103ce40c0e5c2f78f05410e084cc371e4c99010ac4",
+    "preview_width": 2200,
+    "preview_height": 1225
+  },
+  {
+    "figure": 5,
+    "title": "Synthesis, reasoning, and generation",
+    "source_filename": "survey-5-2.pdf",
+    "pdf": "fig05-synthesis.pdf",
+    "preview": "fig05-synthesis.png",
+    "sha256": "abfae0a2cd247f254157c597c0de86e8e4fc070c48da9fcda4a05b9b8e0c499b",
+    "preview_width": 2200,
+    "preview_height": 1241
+  }
+]

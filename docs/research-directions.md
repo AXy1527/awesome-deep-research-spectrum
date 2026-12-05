@@ -18,6 +18,8 @@ Report generation combines existing evidence. Scientific discovery additionally 
 
 **Starting points:** [The AI Scientist](catalog.md#aiscientist), [AI Co-Scientist](catalog.md#aicoscientist), [Popper](catalog.md#popper), [DiscoveryWorld](catalog.md#discoveryworld), [PaperBench](catalog.md#paperbench).
 
+**Extended reading:** [Kosmos](catalog.md#kosmos), [Robin](catalog.md#robin), and [ERA](catalog.md#era) offer different computational and laboratory research workflows to examine against these questions.
+
 ## 2. Learnable memory over long investigations
 
 Research agents need to preserve evidence, intermediate plans, failed experiments, and unresolved contradictions. Summarizing a long trajectory is useful, but it can discard details that become important later. Persistent memory also introduces stale information and competing versions of the same claim.
@@ -31,6 +33,8 @@ Research agents need to preserve evidence, intermediate plans, failed experiment
 **Useful evidence:** long-horizon tasks with delayed dependencies, controlled changes in facts, source-trace retention, and downstream performance under fixed memory budgets.
 
 **Starting points:** [MemGPT](catalog.md#memgpt), [AriGraph](catalog.md#arigraph), [ReSum](catalog.md#resum), [AgentFold](catalog.md#agentfold), [AgentRxiv](catalog.md#agentrxiv).
+
+**Extended reading:** [MemAgent](catalog.md#memagent) trains memory updates; [MemoryAgentBench](catalog.md#memoryagentbench) and [EvalMem](catalog.md#evalmem) provide complementary ways to test retention, forgetting, and failure location.
 
 ## 3. Self-improvement without self-reinforcing errors
 
@@ -46,6 +50,8 @@ An agent can improve through better trajectories, policy updates, distillation, 
 
 **Starting points:** [EvolveSearch](catalog.md#evolvesearch), [OpenSeeker-v2](catalog.md#openseekerv2), [on-policy distillation](catalog.md#gkd), [self-evolving agents survey](catalog.md#selfevolving).
 
+**Extended reading:** [ReasoningBank](catalog.md#reasoningbank) studies reuse of successful and failed experiences; [RAGEN](catalog.md#ragen) examines instability in multi-turn policy training.
+
 ## 4. Research grounded across modalities
 
 Charts, tables, screenshots, videos, and experimental observations carry information that text-only research can miss. The challenge is not simply accepting image input: an agent must preserve the relationship between a claim and the exact visual evidence that supports it.
@@ -59,6 +65,8 @@ Charts, tables, screenshots, videos, and experimental observations carry informa
 **Useful evidence:** claim-to-region attribution checks, adversarial chart/table cases, modality-specific error analysis, and expert assessment of multimodal reports.
 
 **Starting points:** [WebWatcher](catalog.md#webwatcher), [Deep-Reporter](catalog.md#deepreporter), [GAIA](catalog.md#gaia).
+
+**Extended reading:** [WebVoyager](catalog.md#webvoyager) and [BrowserGym](catalog.md#browsergym) connect visual evidence to real browser interaction and reproducible environment interfaces.
 
 ## 5. Trust, safety, and human–agent collaboration
 
@@ -75,6 +83,8 @@ Open-web research combines untrusted evidence, tool actions, and claims that peo
 
 **Starting points:** [SAFE](catalog.md#safe), the survey's Section 7.4, and [evaluation practices](evaluation.md).
 
+**Extended reading:** [AgentDojo](catalog.md#agentdojo), [InjecAgent](catalog.md#injecagent), [AgentHarm](catalog.md#agentharm), and [Agent-SafetyBench](catalog.md#agentsafetybench) separate indirect injection, deliberate misuse, and broader interaction risks.
+
 ## 6. Capability matched to task and cost
 
 Not every question requires a long research trajectory. The useful target is a system that deploys sufficient capability for the task while controlling latency, tool use, and human verification effort. Under-investigation and unnecessary autonomy should both be measured.
@@ -88,3 +98,5 @@ Not every question requires a long research trajectory. The useful target is a s
 **Useful evidence:** quality–cost curves on matched tasks, fixed-backbone comparisons, explicit search/token budgets, and escalation or abstention rates.
 
 **Starting points:** [DeepDiver](catalog.md#deepdiver), [BrowseConf](catalog.md#browseconf), [OffSeeker](catalog.md#offseeker), and the survey's level-aligned evaluation and cost discussion.
+
+**Extended reading:** [LLMCompiler](catalog.md#llmcompiler) examines parallel tool scheduling, while [DeepPlanning](catalog.md#deepplanning) makes global constraints and resource budgets explicit.

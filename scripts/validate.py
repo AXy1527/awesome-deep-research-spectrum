@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate catalog metadata, generated views, and local Markdown links."""
 import datetime
+import hashlib
 import json
 import re
 import sys
@@ -9,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 
 from build_catalog import ROOT, GROUPS, outputs
 
-TAGS = set('planning acquisition memory synthesis multimodal data sft rl distillation inference context evaluation answer search report discovery cross-spectrum'.split())
+TAGS = set('planning acquisition memory synthesis multimodal data sft rl distillation inference context evaluation answer search report discovery cross-spectrum safety'.split())
 REQUIRED = {'id', 'name', 'title', 'year', 'paper_url', 'code_url', 'group', 'level', 'tags', 'survey_location', 'summary', 'origin', 'link_status', 'verified_on', 'code_verified_on'}
 
 
@@ -77,14 +78,18 @@ def main():
             errors.append(f'{ident}: primary-link status/date mismatch')
         if bool(p['code_url']) != bool(p['code_verified_on']):
             errors.append(f'{ident}: repository link/date mismatch')
-        for key in ('verified_on', 'code_verified_on'):
-            if p[key]:
+        for key in ('verified_on', 'code_verified_on', 'added_on'):
+            if p.get(key):
                 try:
                     date = datetime.date.fromisoformat(p[key])
                     if date > datetime.date.today():
                         raise ValueError('future date')
                 except (ValueError, TypeError):
                     errors.append(f'{ident}: invalid {key}')
+        if p.get('year_basis') not in (None, 'preprint-first-posted'):
+            errors.append(f'{ident}: unknown year basis')
+        if p.get('reading_sections') and (not isinstance(p['reading_sections'], list) or any(not re.fullmatch(r'[1-7](?:\.[1-9])?', s) for s in p['reading_sections'])):
+            errors.append(f'{ident}: invalid chapter reading routes')
         if p['group'] in ('capabilities', 'optimization', 'benchmarks', 'surveys') and p['level']:
             errors.append(f'{ident}: component/index entry should not have a standalone level')
         if p['group'] in ('l0', 'l1', 'boundary', 'l2', 'l3', 'l4') and not p['level']:
@@ -118,6 +123,18 @@ def main():
                 errors.append(f'{path.name}: missing anchor {target}')
 
     readme = (ROOT / 'README.md').read_text()
+    manifest_path = ROOT/'assets/paper/manifest.json'
+    if manifest_path.exists():
+        manifest=json.loads(manifest_path.read_text())
+        if [p['figure'] for p in manifest] != [1,2,3,4,5]:
+            errors.append('Figure manifest must contain Figures 1–5 in order')
+        for p in manifest:
+            pdf=manifest_path.parent/p['pdf']
+            preview=manifest_path.parent/p['preview']
+            if not pdf.exists() or hashlib.sha256(pdf.read_bytes()).hexdigest()!=p['sha256']:
+                errors.append(f"Figure {p['figure']}: source PDF missing or checksum mismatch")
+            if not preview.exists() or preview.read_bytes()[:8]!=b'\x89PNG\r\n\x1a\n':
+                errors.append(f"Figure {p['figure']}: PNG preview missing or invalid")
     citation = re.search(r'```bibtex\n(.*?)\n```', readme, re.S)
     if not citation or citation[1].strip() != (ROOT / 'citation.bib').read_text().strip():
         errors.append('README citation and citation.bib differ')

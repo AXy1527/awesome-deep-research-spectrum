@@ -1822,5 +1822,1032 @@
     "link_status": "verified",
     "verified_on": "2026-12-05",
     "code_verified_on": null
+  },
+  {
+    "id": "lats",
+    "name": "LATS",
+    "title": "Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2310.04406",
+    "code_url": "https://github.com/andyz245/LanguageAgentTreeSearch",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "planning",
+      "inference"
+    ],
+    "survey_location": "",
+    "summary": "Combines tree search, model-based value estimates, reflection, and environment feedback. Read it to compare deliberate exploration with a single prompted action sequence.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.2"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "adapt",
+    "name": "ADaPT",
+    "title": "ADaPT: As-Needed Decomposition and Planning with Language Models",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2311.05772",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "planning"
+    ],
+    "survey_location": "",
+    "summary": "Recursively decomposes a task when an executor cannot complete it. Connects planning granularity to task difficulty and executor capability, rather than always using a fixed decomposition.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.2"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "llmcompiler",
+    "name": "LLMCompiler",
+    "title": "An LLM Compiler for Parallel Function Calling",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2312.04511",
+    "code_url": "https://github.com/SqueezeAILab/LLMCompiler",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "planning",
+      "acquisition",
+      "inference"
+    ],
+    "survey_location": "",
+    "summary": "Plans tool dependencies and dispatches independent function calls in parallel. Useful for studying latency, coordination, and the difference between a dependency graph and a sequential agent loop.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.2"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "raptor",
+    "name": "RAPTOR",
+    "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2401.18059",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "acquisition",
+      "memory",
+      "synthesis"
+    ],
+    "survey_location": "",
+    "summary": "Builds a hierarchy of clustered summaries and retrieves at multiple abstraction levels. Complements flat passage retrieval when a research question needs both local evidence and document-wide context.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.3",
+      "3.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "lightrag",
+    "name": "LightRAG",
+    "title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2410.05779",
+    "code_url": "https://github.com/HKUDS/LightRAG",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "acquisition",
+      "memory"
+    ],
+    "survey_location": "",
+    "summary": "Combines graph indexing with low- and high-level retrieval and incremental updates. A reading path into how relational structure and corpus maintenance affect evidence access.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.3",
+      "3.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "hipporag",
+    "name": "HippoRAG",
+    "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2405.14831",
+    "code_url": "https://github.com/OSU-NLP-Group/HippoRAG",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "acquisition",
+      "memory"
+    ],
+    "survey_location": "",
+    "summary": "Uses knowledge graphs and personalized PageRank for associative retrieval inspired by hippocampal indexing. Provides background for HippoRAG 2 and the distinction between memory organization and agent decision authority.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.3",
+      "3.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "hipporag2",
+    "name": "HippoRAG 2",
+    "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2502.14802",
+    "code_url": "https://github.com/OSU-NLP-Group/HippoRAG",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "acquisition",
+      "memory"
+    ],
+    "survey_location": "Section 2.2; graph retrieval and non-parametric memory",
+    "summary": "Adds passage integration and stronger online model use to graph-based retrieval. Connects factual recall, associative memory, and non-parametric continual learning without treating a memory component as a complete research agent.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.3",
+      "3.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "memorag",
+    "name": "MemoRAG",
+    "title": "MemoRAG: Boosting Long Context Processing with Global Memory-Enhanced Retrieval Augmentation",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2409.05591",
+    "code_url": "https://github.com/qhjqhj00/MemoRAG",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "memory",
+      "acquisition",
+      "synthesis",
+      "context"
+    ],
+    "survey_location": "",
+    "summary": "Uses a compressed global memory to produce retrieval clues, then generates an answer from retrieved evidence. Useful for understanding the interaction between broad contextual understanding and selective evidence retrieval.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.3",
+      "3.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "amem",
+    "name": "A-MEM",
+    "title": "A-MEM: Agentic Memory for LLM Agents",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2502.12110",
+    "code_url": "https://github.com/WujiangXu/A-mem",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "memory"
+    ],
+    "survey_location": "Section 3.4; consolidation and indexing",
+    "summary": "Organizes memories as structured notes with dynamic links and updates to existing representations. Makes consolidation, indexing, and memory evolution concrete within the survey memory lifecycle.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "longmemeval",
+    "name": "LongMemEval",
+    "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2410.10813",
+    "code_url": "https://github.com/xiaowu0162/LongMemEval",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "memory"
+    ],
+    "survey_location": "",
+    "summary": "Tests information extraction, multi-session and temporal reasoning, knowledge updates, and abstention across extended chat histories. A component-level memory benchmark, rather than a test of scientific discovery.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.4",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "locomo",
+    "name": "LoCoMo",
+    "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2402.17753",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "memory",
+      "multimodal"
+    ],
+    "survey_location": "",
+    "summary": "Evaluates long-term conversational memory through question answering, event summarization, and multimodal dialogue generation. Useful for temporal consistency; conversational success alone does not establish research-agent competence.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.4",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "memoryagentbench",
+    "name": "MemoryAgentBench",
+    "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2507.05257",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "memory"
+    ],
+    "survey_location": "",
+    "summary": "Evaluates incremental memory through retrieval, test-time learning, long-range understanding, and selective forgetting. Extends evaluation beyond finding a single fact in a static long context.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.4",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "browsergym",
+    "name": "BrowserGym / AgentLab",
+    "title": "The BrowserGym Ecosystem for Web Agent Research",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2412.05467",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "search",
+      "multimodal"
+    ],
+    "survey_location": "",
+    "summary": "Unifies web-agent environments and provides AgentLab for experiments and analysis. Supports more reproducible comparisons by making observation spaces, action spaces, and evaluation harnesses explicit.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.3",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "visualwebarena",
+    "name": "VisualWebArena",
+    "title": "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2401.13649",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "search",
+      "multimodal"
+    ],
+    "survey_location": "Section 5.1; visual web environments",
+    "summary": "Tests realistic web tasks that require both visual grounding and action execution. Extends text-only browsing evaluation to interfaces where images carry task-critical information.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.3",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "agentdojo",
+    "name": "AgentDojo",
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2406.13352",
+    "code_url": "https://github.com/ethz-spylab/agentdojo",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "safety"
+    ],
+    "survey_location": "",
+    "summary": "Provides an extensible environment for tool-using agents exposed to untrusted data. Evaluates prompt-injection attacks and defenses alongside the ability to complete legitimate tasks.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "5",
+      "7.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "injecagent",
+    "name": "InjecAgent",
+    "title": "InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2403.02691",
+    "code_url": "https://github.com/uiuc-kang-lab/InjecAgent",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "safety"
+    ],
+    "survey_location": "",
+    "summary": "Tests indirect prompt injection through external content consumed by tool-integrated agents. Useful for separating an instruction from evidence and studying threats introduced by web or document retrieval.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "5",
+      "7.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "agentharm",
+    "name": "AgentHarm",
+    "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2410.09024",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "safety"
+    ],
+    "survey_location": "",
+    "summary": "Evaluates whether agents refuse harmful requests and whether attacks preserve the ability to execute multi-step harmful tasks. Complements indirect-injection tests with deliberate agent-misuse evaluation.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "5",
+      "7.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "agentsafetybench",
+    "name": "Agent-SafetyBench",
+    "title": "Agent-SafetyBench: Evaluating the Safety of LLM Agents",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2412.14470",
+    "code_url": "https://github.com/thu-coai/Agent-SafetyBench",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "safety"
+    ],
+    "survey_location": "",
+    "summary": "Evaluates safety across interactive environments, risk categories, and failure modes. Broadens assessment from answer quality to risk awareness and behavior during tool-mediated interactions.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "5",
+      "7.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "deepresearcher",
+    "name": "DeepResearcher",
+    "title": "DeepResearcher: Scaling Deep Research via Reinforcement Learning in Real-world Environments",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2504.03160",
+    "code_url": "https://github.com/GAIR-NLP/DeepResearcher",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "planning",
+      "acquisition",
+      "sft",
+      "rl"
+    ],
+    "survey_location": "Sections 4.3–4.4; trajectory training and open-web reinforcement learning",
+    "summary": "Trains research agents with reinforcement learning in real web environments and uses browsing agents to process pages. Helps compare open-web training with learning inside a fixed retrieval corpus.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.3",
+      "4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "agentlightning",
+    "name": "Agent Lightning",
+    "title": "Agent Lightning: Train ANY AI Agents with Reinforcement Learning",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2508.03680",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "rl",
+      "planning",
+      "acquisition"
+    ],
+    "survey_location": "",
+    "summary": "Separates agent execution from reinforcement-learning infrastructure and decomposes trajectories for credit assignment. Useful for understanding how training interfaces support complex workflows and multiple agents.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "agentgymrl",
+    "name": "AgentGym-RL",
+    "title": "AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2509.08755",
+    "code_url": "https://github.com/WooooDyy/AgentGym-RL",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "rl",
+      "data",
+      "planning"
+    ],
+    "survey_location": "",
+    "summary": "Provides multi-turn reinforcement-learning environments and a curriculum that gradually expands interaction horizons. Connects environment design, exploration, and training stability in long sequences of decisions.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "ragen",
+    "name": "RAGEN",
+    "title": "RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2504.20073",
+    "code_url": "https://github.com/mll-lab-nu/RAGEN",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "rl",
+      "planning",
+      "data"
+    ],
+    "survey_location": "",
+    "summary": "Studies trajectory-level reinforcement learning and training instability in interactive agents. Highlights how rollout design, feedback frequency, and reasoning-aware rewards affect learned behavior.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "toolrl",
+    "name": "ToolRL",
+    "title": "ToolRL: Reward is All Tool Learning Needs",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2504.13958",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "rl",
+      "acquisition"
+    ],
+    "survey_location": "",
+    "summary": "Studies reward type, scale, granularity, and scheduling for tool selection and arguments. Connects reward design to generalization in tool use rather than relying only on final-answer matching.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "reasoningbank",
+    "name": "ReasoningBank",
+    "title": "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2509.25140",
+    "code_url": "https://github.com/google-research/reasoning-bank",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "memory",
+      "planning",
+      "inference"
+    ],
+    "survey_location": "",
+    "summary": "Distills reusable reasoning strategies from both successful and failed experiences and retrieves them for later tasks. Connects persistent memory to experience-based improvement and inference-time scaling.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.4",
+      "7.2"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "memagent",
+    "name": "MemAgent",
+    "title": "MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2507.02259",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "memory",
+      "context",
+      "rl"
+    ],
+    "survey_location": "",
+    "summary": "Learns to read documents in segments and overwrite a compact memory through multi-conversation reinforcement learning. An example of training a context-management mechanism directly for long-document tasks.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.4",
+      "4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "alce",
+    "name": "ALCE",
+    "title": "Enabling Large Language Models to Generate Text with Citations",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2305.14627",
+    "code_url": "https://github.com/princeton-nlp/ALCE",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "synthesis",
+      "answer",
+      "report"
+    ],
+    "survey_location": "",
+    "summary": "Evaluates citation-bearing generation through fluency, correctness, and citation quality. Helps distinguish a plausible answer from an answer whose individual claims are supported by its references.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.5",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "factscore",
+    "name": "FActScore",
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2305.14251",
+    "code_url": "https://github.com/shmsw25/FActScore",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "synthesis",
+      "report"
+    ],
+    "survey_location": "",
+    "summary": "Decomposes long-form output into atomic factual claims and checks support against a knowledge source. Useful for factual precision, with coverage, novelty, and coherence requiring separate assessment.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.5",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "rarr",
+    "name": "RARR",
+    "title": "RARR: Researching and Revising What Language Models Say, Using Language Models",
+    "year": 2022,
+    "paper_url": "https://arxiv.org/abs/2210.08726",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "synthesis",
+      "acquisition"
+    ],
+    "survey_location": "",
+    "summary": "Retrieves evidence for an existing response and revises unsupported content while preserving supported material. Provides a concrete post-generation alternative to generating citations and claims together.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "kosmos",
+    "name": "Kosmos",
+    "title": "Kosmos: An AI Scientist for Autonomous Discovery",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2511.02824",
+    "code_url": "",
+    "group": "l4",
+    "level": "Scientific discovery workflow; decision authority not independently assigned",
+    "tags": [
+      "planning",
+      "acquisition",
+      "memory",
+      "synthesis"
+    ],
+    "survey_location": "",
+    "summary": "Coordinates literature search, data analysis, and hypothesis generation through a shared world model. Read the reported discovery case studies and their verification separately from the system architecture.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "7.2"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "robin",
+    "name": "Robin",
+    "title": "Robin: A multi-agent system for automating scientific discovery",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2505.13400",
+    "code_url": "",
+    "group": "l4",
+    "level": "Laboratory-in-the-loop scientific workflow; human participation is explicit",
+    "tags": [
+      "planning",
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "",
+    "summary": "Connects literature search and data-analysis agents in an iterative laboratory-in-the-loop workflow. Useful for examining how hypothesis revision, external experiments, and human participation interact in scientific discovery.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "7.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "paperqa2",
+    "name": "PaperQA2",
+    "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2409.13740",
+    "code_url": "",
+    "group": "l3",
+    "level": "Literature synthesis workflow; learned decision authority not assigned",
+    "tags": [
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "",
+    "summary": "Studies scientific literature search, cited summaries, and contradiction detection with expert comparisons. Connects report synthesis to source quality and introduces LitQA2 for difficult literature questions.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "deepsynth",
+    "name": "DEEPSYNTH",
+    "title": "A Benchmark for Deep Information Synthesis",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2602.21143",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "synthesis",
+      "search",
+      "answer"
+    ],
+    "survey_location": "",
+    "summary": "Tests information gathering and structured reasoning across multiple sources to produce verifiable insights. Complements fact lookup by asking whether an agent can combine evidence into a new task-specific conclusion.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.5",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "deepsyntheval",
+    "name": "DeepSynth-Eval",
+    "title": "DeepSynth-Eval: Objectively Evaluating Information Consolidation in Deep Survey Writing",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2601.03540",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "synthesis",
+      "report"
+    ],
+    "survey_location": "",
+    "summary": "Uses reference-derived oracle contexts to isolate survey-writing synthesis from retrieval errors. Evaluates factual coverage and structural constraints with separate checklists.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.5",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "deepplanning",
+    "name": "DeepPlanning",
+    "title": "DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2601.18137",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "planning",
+      "search"
+    ],
+    "survey_location": "",
+    "summary": "Tests travel and shopping tasks with information gathering, local constraints, and global resource budgets. Useful for diagnosing planning beyond selecting the next plausible action.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.2",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "agentplanningbench",
+    "name": "Agent Planning Benchmark",
+    "title": "Agent Planning Benchmark: A Diagnostic Framework for Planning Capabilities in LLM Agents",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2606.04874",
+    "code_url": "https://github.com/Mikivishy/AgentPlanningBenchmark",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "planning",
+      "multimodal"
+    ],
+    "survey_location": "",
+    "summary": "Diagnoses plan quality, feedback-conditioned replanning, tool noise, broken tools, and infeasible tasks. Separates weaknesses in planning from downstream execution failures.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.2",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "evalmem",
+    "name": "EvalMem",
+    "title": "EvalMem: An Operation-Level Diagnostic Framework for Long-Term Memory Systems",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2609.22231",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "memory"
+    ],
+    "survey_location": "",
+    "summary": "Separates memory failures into encoding, retrieval, and generation through operation-level examiners. Helps identify whether missing answers arise from storage, evidence access, or reasoning over available evidence.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.4",
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "era",
+    "name": "Empirical Research Assistance (ERA)",
+    "title": "An AI system to help scientists write expert-level empirical software",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2509.06503",
+    "code_url": "",
+    "group": "l4",
+    "level": "Scientific software optimization; discovery evidence is task-specific",
+    "tags": [
+      "planning",
+      "acquisition",
+      "synthesis",
+      "inference"
+    ],
+    "survey_location": "",
+    "summary": "Uses language models and tree search to optimize software for scientific tasks with measurable objectives. Read as a case study of empirical software discovery, with domain-specific validation of the resulting methods.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "7.2"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "scienceagentsvision",
+    "name": "Scientific agents perspective",
+    "title": "Autonomous Agents for Scientific Discovery: Orchestrating Scientists, Language, Code, and Physics",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2510.09901",
+    "code_url": "",
+    "group": "surveys",
+    "level": "",
+    "tags": [
+      "planning",
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "",
+    "summary": "Examines how scientific agents coordinate researchers, language, code, and physical processes across a discovery cycle. Complements the capability spectrum with a lifecycle and human-participation perspective.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "7.4"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "webvoyager",
+    "name": "WebVoyager",
+    "title": "WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2401.13919",
+    "code_url": "https://github.com/MinorJerry/WebVoyager",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "acquisition",
+      "planning",
+      "multimodal"
+    ],
+    "survey_location": "",
+    "summary": "Combines screenshots and browser actions to complete tasks on real websites and studies multimodal evaluation. Connects visual grounding to the broader action space of research agents.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05",
+    "added_on": "2026-12-05",
+    "reading_sections": [
+      "3.3",
+      "7.3"
+    ],
+    "year_basis": "preprint-first-posted"
   }
 ]

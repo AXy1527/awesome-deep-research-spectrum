@@ -1,59 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="430" viewBox="0 0 1080 430" role="img" aria-labelledby="title desc">
-  <title id="title">From retrieval to discovery: the L0–L4 spectrum</title>
-  <desc id="desc">Five typical output and planning regimes: static RAG, workflow search, agentic DeepSearch, DeepResearch reports, and scientific discovery. Decision authority is recorded separately; authored workflows can reach report and discovery levels.</desc>
-  <defs>
-    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7" fill="none" stroke="#8290a5" stroke-width="1.4"/></marker>
-  </defs>
-  <rect width="1080" height="430" rx="18" fill="#f6f8fc"/>
-  <g font-family="Inter, Arial, sans-serif" fill="#172840">
-    <text x="40" y="43" font-size="12" font-weight="700" letter-spacing="2.2" fill="#526a91">DEEP RESEARCH SPECTRUM</text>
-    <text x="40" y="82" font-size="31" font-weight="700">From retrieval to discovery</text>
-    <text x="40" y="111" font-size="16" fill="#526278">What does the system deliver, and how far ahead does it plan?</text>
-    <g transform="translate(40 143)">
-      <rect width="184" height="178" rx="13" fill="#e1e9f5"/>
-      <text x="18" y="36" font-size="26" font-weight="700" fill="#37577f">L0</text>
-      <text x="18" y="65" font-size="16" font-weight="700">Static RAG</text>
-      <text x="18" y="103" font-size="17" font-weight="600">Snippet</text>
-      <text x="18" y="139" font-size="13" fill="#526278">Fixed retrieval</text>
-      <text x="18" y="157" font-size="13" fill="#526278">schedule</text>
-    </g>
-    <g transform="translate(244 143)">
-      <rect width="184" height="178" rx="13" fill="#dbedf0"/>
-      <text x="18" y="36" font-size="26" font-weight="700" fill="#326674">L1</text>
-      <text x="18" y="65" font-size="16" font-weight="700">Workflow search</text>
-      <text x="18" y="103" font-size="17" font-weight="600">Aggregated answer</text>
-      <text x="18" y="139" font-size="13" fill="#526278">Short, authored</text>
-      <text x="18" y="157" font-size="13" fill="#526278">retrieval loop</text>
-    </g>
-    <g transform="translate(448 143)">
-      <rect width="184" height="178" rx="13" fill="#e4eddc"/>
-      <text x="18" y="36" font-size="26" font-weight="700" fill="#55733f">L2</text>
-      <text x="18" y="65" font-size="16" font-weight="700">Agentic DeepSearch</text>
-      <text x="18" y="97" font-size="17" font-weight="600">Evidence-grounded</text>
-      <text x="18" y="118" font-size="17" font-weight="600">answer</text>
-      <text x="18" y="149" font-size="13" fill="#526278">Multi-step search</text>
-    </g>
-    <g transform="translate(652 143)">
-      <rect width="184" height="178" rx="13" fill="#f7edcf"/>
-      <text x="18" y="36" font-size="26" font-weight="700" fill="#8d6a25">L3</text>
-      <text x="18" y="65" font-size="16" font-weight="700">DeepResearch</text>
-      <text x="18" y="103" font-size="17" font-weight="600">Research report</text>
-      <text x="18" y="139" font-size="13" fill="#526278">Long-horizon</text>
-      <text x="18" y="157" font-size="13" fill="#526278">investigation</text>
-    </g>
-    <g transform="translate(856 143)">
-      <rect width="184" height="178" rx="13" fill="#f4dfd5"/>
-      <text x="18" y="36" font-size="26" font-weight="700" fill="#a65d43">L4</text>
-      <text x="18" y="65" font-size="16" font-weight="700">Autonomous scientist</text>
-      <text x="18" y="103" font-size="17" font-weight="600">New knowledge</text>
-      <text x="18" y="139" font-size="13" fill="#526278">Cross-experiment</text>
-      <text x="18" y="157" font-size="13" fill="#526278">research loop</text>
-    </g>
-    <g stroke="#8290a5" stroke-width="1.3" marker-end="url(#arrow)">
-      <path d="M226 229 H240"/><path d="M430 229 H444"/><path d="M634 229 H648"/><path d="M838 229 H852"/>
-    </g>
-    <rect x="40" y="341" width="1000" height="60" rx="10" fill="#fff" stroke="#dce2ec"/>
-    <text x="58" y="365" font-size="15" font-weight="700">Decision authority is a separate dimension.</text>
-    <text x="58" y="386" font-size="14" fill="#526278">Authored workflows can produce reports (L3w) and support discovery (L4w); outputs alone do not prove learned control.</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+<title id="title">From retrieval to discovery: the L0–L4 spectrum</title>
+<desc id="desc">Five aligned columns compare output, planning horizon, and decision authority. L0 delivers snippets; L1 aggregated answers; L2 evidence-grounded answers; L3 reports; L4 new knowledge claims requiring verification. Decision authority is reported separately.</desc>
+<rect width="1200" height="690" rx="20" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#182c42">
+<text x="40" y="41" font-size="13" font-weight="700" fill="#526780" letter-spacing="2">DEEP RESEARCH SPECTRUM</text>
+<text x="40" y="83" font-size="34" font-weight="700" fill="#182c42" >From retrieval to discovery</text>
+<text x="40" y="116" font-size="19" font-weight="400" fill="#526278" >Compare the output, the planning horizon, and who controls the research decisions.</text>
+<rect x="40" y="148" width="208" height="410" rx="14" fill="#eaf0fa" stroke="#35577d" stroke-opacity=".18"/>
+<text x="58" y="191" font-size="32" font-weight="700" fill="#35577d" >L0</text>
+<text x="58" y="225" font-size="20" font-weight="700" fill="#182c42" >Static RAG</text>
+<path d="M58 270 H230" stroke="#35577d" stroke-opacity=".20"/>
+<text x="58" y="297" font-size="11" font-weight="700" fill="#35577d" letter-spacing="1.1">OUTPUT</text>
+<text x="58" y="326" font-size="20" font-weight="600" fill="#182c42" >Snippet</text>
+<text x="58" y="382" font-size="11" font-weight="700" fill="#35577d" letter-spacing="1.1">PLANNING HORIZON</text>
+<text x="58" y="411" font-size="18" font-weight="400" fill="#182c42" >Single step /</text>
+<text x="58" y="435" font-size="18" font-weight="400" fill="#182c42" >fixed schedule</text>
+<text x="58" y="467" font-size="11" font-weight="700" fill="#35577d" letter-spacing="1.1">DECISION AUTHORITY</text>
+<text x="58" y="496" font-size="18" font-weight="400" fill="#182c42" >Fixed retrieval</text>
+<text x="58" y="520" font-size="18" font-weight="400" fill="#182c42" >control</text>
+<path d="M252 339 h12 m-4 -4 4 4 -4 4" fill="none" stroke="#8190a0" stroke-width="1.5"/>
+<rect x="268" y="148" width="208" height="410" rx="14" fill="#e7f3f4" stroke="#286570" stroke-opacity=".18"/>
+<text x="286" y="191" font-size="32" font-weight="700" fill="#286570" >L1</text>
+<text x="286" y="225" font-size="20" font-weight="700" fill="#182c42" >Workflow search</text>
+<path d="M286 270 H458" stroke="#286570" stroke-opacity=".20"/>
+<text x="286" y="297" font-size="11" font-weight="700" fill="#286570" letter-spacing="1.1">OUTPUT</text>
+<text x="286" y="326" font-size="20" font-weight="600" fill="#182c42" >Aggregated</text>
+<text x="286" y="350" font-size="20" font-weight="600" fill="#182c42" >answer</text>
+<text x="286" y="382" font-size="11" font-weight="700" fill="#286570" letter-spacing="1.1">PLANNING HORIZON</text>
+<text x="286" y="411" font-size="18" font-weight="400" fill="#182c42" >Short, designed</text>
+<text x="286" y="435" font-size="18" font-weight="400" fill="#182c42" >retrieval loop</text>
+<text x="286" y="467" font-size="11" font-weight="700" fill="#286570" letter-spacing="1.1">DECISION AUTHORITY</text>
+<text x="286" y="496" font-size="18" font-weight="400" fill="#182c42" >Human-authored</text>
+<text x="286" y="520" font-size="18" font-weight="400" fill="#182c42" >workflow</text>
+<path d="M480 339 h12 m-4 -4 4 4 -4 4" fill="none" stroke="#8190a0" stroke-width="1.5"/>
+<rect x="496" y="148" width="208" height="410" rx="14" fill="#edf4e7" stroke="#4d713c" stroke-opacity=".18"/>
+<text x="514" y="191" font-size="32" font-weight="700" fill="#4d713c" >L2</text>
+<text x="514" y="225" font-size="20" font-weight="700" fill="#182c42" >Agentic</text>
+<text x="514" y="249" font-size="20" font-weight="700" fill="#182c42" >DeepSearch</text>
+<path d="M514 270 H686" stroke="#4d713c" stroke-opacity=".20"/>
+<text x="514" y="297" font-size="11" font-weight="700" fill="#4d713c" letter-spacing="1.1">OUTPUT</text>
+<text x="514" y="326" font-size="20" font-weight="600" fill="#182c42" >Evidence-grounded</text>
+<text x="514" y="350" font-size="20" font-weight="600" fill="#182c42" >answer</text>
+<text x="514" y="382" font-size="11" font-weight="700" fill="#4d713c" letter-spacing="1.1">PLANNING HORIZON</text>
+<text x="514" y="411" font-size="18" font-weight="400" fill="#182c42" >Multi-step</text>
+<text x="514" y="435" font-size="18" font-weight="400" fill="#182c42" >information seeking</text>
+<text x="514" y="467" font-size="11" font-weight="700" fill="#4d713c" letter-spacing="1.1">DECISION AUTHORITY</text>
+<text x="514" y="496" font-size="18" font-weight="400" fill="#182c42" >Learned retrieval</text>
+<text x="514" y="520" font-size="18" font-weight="400" fill="#182c42" >decision policy</text>
+<path d="M708 339 h12 m-4 -4 4 4 -4 4" fill="none" stroke="#8190a0" stroke-width="1.5"/>
+<rect x="724" y="148" width="208" height="410" rx="14" fill="#fcf4dd" stroke="#886719" stroke-opacity=".18"/>
+<text x="742" y="191" font-size="32" font-weight="700" fill="#886719" >L3</text>
+<text x="742" y="225" font-size="20" font-weight="700" fill="#182c42" >DeepResearch</text>
+<path d="M742 270 H914" stroke="#886719" stroke-opacity=".20"/>
+<text x="742" y="297" font-size="11" font-weight="700" fill="#886719" letter-spacing="1.1">OUTPUT</text>
+<text x="742" y="326" font-size="20" font-weight="600" fill="#182c42" >Research</text>
+<text x="742" y="350" font-size="20" font-weight="600" fill="#182c42" >report</text>
+<text x="742" y="382" font-size="11" font-weight="700" fill="#886719" letter-spacing="1.1">PLANNING HORIZON</text>
+<text x="742" y="411" font-size="18" font-weight="400" fill="#182c42" >Long-horizon</text>
+<text x="742" y="435" font-size="18" font-weight="400" fill="#182c42" >investigation</text>
+<text x="742" y="467" font-size="11" font-weight="700" fill="#886719" letter-spacing="1.1">DECISION AUTHORITY</text>
+<text x="742" y="496" font-size="18" font-weight="400" fill="#182c42" >Authored workflow</text>
+<text x="742" y="520" font-size="18" font-weight="400" fill="#182c42" >or learned policy</text>
+<path d="M936 339 h12 m-4 -4 4 4 -4 4" fill="none" stroke="#8190a0" stroke-width="1.5"/>
+<rect x="952" y="148" width="208" height="410" rx="14" fill="#faebe4" stroke="#9d533a" stroke-opacity=".18"/>
+<text x="970" y="191" font-size="32" font-weight="700" fill="#9d533a" >L4</text>
+<text x="970" y="225" font-size="20" font-weight="700" fill="#182c42" >Autonomous</text>
+<text x="970" y="249" font-size="20" font-weight="700" fill="#182c42" >scientist</text>
+<path d="M970 270 H1142" stroke="#9d533a" stroke-opacity=".20"/>
+<text x="970" y="297" font-size="11" font-weight="700" fill="#9d533a" letter-spacing="1.1">OUTPUT</text>
+<text x="970" y="326" font-size="20" font-weight="600" fill="#182c42" >New knowledge</text>
+<text x="970" y="350" font-size="20" font-weight="600" fill="#182c42" >claims</text>
+<text x="970" y="382" font-size="11" font-weight="700" fill="#9d533a" letter-spacing="1.1">PLANNING HORIZON</text>
+<text x="970" y="411" font-size="18" font-weight="400" fill="#182c42" >Cross-experiment</text>
+<text x="970" y="435" font-size="18" font-weight="400" fill="#182c42" >research loop</text>
+<text x="970" y="467" font-size="11" font-weight="700" fill="#9d533a" letter-spacing="1.1">DECISION AUTHORITY</text>
+<text x="970" y="496" font-size="18" font-weight="400" fill="#182c42" >Record the actual</text>
+<text x="970" y="520" font-size="18" font-weight="400" fill="#182c42" >control mechanism</text>
+<rect x="40" y="584" width="1120" height="78" rx="12" fill="#ffffff" stroke="#d9e1e9"/>
+<text x="60" y="614" font-size="20" font-weight="700" fill="#182c42" >A higher output level does not, by itself, establish learned decision authority.</text>
+<text x="60" y="642" font-size="17" font-weight="400" fill="#526278" >L3 and L4 may use authored workflows. Claims of new knowledge need experimental or investigative validation.</text>
+</g>
 </svg>
