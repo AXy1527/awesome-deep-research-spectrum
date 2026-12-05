@@ -1,0 +1,23 @@
+name: Correct an entry
+description: Report incorrect metadata, a moved link, or an unsupported classification.
+title: "[Correction] "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry ID or catalog link
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Current wording and proposed correction
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting primary source
+      description: Include a source URL and, for a classification change, the relevant section, algorithm, or released configuration.
+    validations:
+      required: true

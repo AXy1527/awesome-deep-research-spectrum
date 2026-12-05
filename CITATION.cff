@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If this collection informs your research, please cite the accompanying survey."
+type: dataset
+title: "Awesome Deep Research Spectrum"
+repository-code: "https://github.com/AXy1527/awesome-deep-research-spectrum"
+authors:
+  - family-names: Wu
+    given-names: Xingyu
+  - family-names: Yan
+    given-names: Yuchen
+  - family-names: Shen
+    given-names: Yongliang
+  - family-names: Shao
+    given-names: Jian
+  - family-names: Zhuang
+    given-names: Yueting
+  - family-names: Xiao
+    given-names: Jun
+license: MIT
+preferred-citation:
+  type: article
+  title: "From retrieval to discovery: a capability-centric survey of the deep research spectrum"
+  authors:
+    - family-names: Wu
+      given-names: Xingyu
+    - family-names: Yan
+      given-names: Yuchen
+    - family-names: Shen
+      given-names: Yongliang
+    - family-names: Shao
+      given-names: Jian
+    - family-names: Zhuang
+      given-names: Yueting
+    - family-names: Xiao
+      given-names: Jun
+  journal: "ENGINEERING Information Technology & Electronic Engineering"
+  year: 2026
+  doi: 10.1631/ENG.ITEE.2026.0188
+  url: https://doi.org/10.1631/ENG.ITEE.2026.0188
+  notes: "Early access"

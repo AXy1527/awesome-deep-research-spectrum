@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "rag2020",
+    "name": "RAG",
+    "title": "Retrieval-augmented generation for knowledge-intensive NLP tasks",
+    "year": 2020,
+    "paper_url": "https://arxiv.org/abs/2005.11401",
+    "code_url": "",
+    "group": "l0",
+    "level": "L0",
+    "tags": [
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "2.2",
+    "summary": "Combines parametric generation with retrieved passages; the baseline for fixed-schedule retrieval.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "graphrag",
+    "name": "GraphRAG",
+    "title": "From local to global: A graph RAG approach to query-focused summarization",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2404.16130",
+    "code_url": "",
+    "group": "l0",
+    "level": "L0 (fixed-control configuration)",
+    "tags": [
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "2.2",
+    "summary": "Uses graph communities and summaries for corpus-level questions; graph structure alone does not establish agentic control.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "selfask",
+    "name": "Self-ask",
+    "title": "Measuring and narrowing the compositionality gap in language models",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2210.03350",
+    "code_url": "",
+    "group": "l1",
+    "level": "L1",
+    "tags": [
+      "planning",
+      "acquisition"
+    ],
+    "survey_location": "2.3",
+    "summary": "Decomposes a question into follow-up questions within an authored prompting procedure.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "ircot",
+    "name": "IRCoT",
+    "title": "Interleaving retrieval with chain-of-thought reasoning for knowledge-intensive multi-step questions",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2212.10509",
+    "code_url": "https://github.com/StonyBrookNLP/ircot",
+    "group": "l1",
+    "level": "L1",
+    "tags": [
+      "planning",
+      "acquisition"
+    ],
+    "survey_location": "2.3",
+    "summary": "Interleaves retrieval and chain-of-thought steps to support multi-hop question answering.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "flare",
+    "name": "FLARE",
+    "title": "Active retrieval augmented generation",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2305.06983",
+    "code_url": "https://github.com/jzbjyb/FLARE",
+    "group": "l1",
+    "level": "L1",
+    "tags": [
+      "acquisition"
+    ],
+    "survey_location": "2.3",
+    "summary": "Uses anticipated text and confidence thresholds to trigger retrieval inside a designed control loop.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "selfrag",
+    "name": "Self-RAG",
+    "title": "Self-RAG: Learning to retrieve, generate, and critique through self-reflection",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2310.11511",
+    "code_url": "",
+    "group": "l1",
+    "level": "L1 under the survey criterion",
+    "tags": [
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "2.3; Table 4",
+    "summary": "Learns reflection signals; distinguishes learned components from an end-to-end retrieval decision policy.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "adaptiverag",
+    "name": "Adaptive-RAG",
+    "title": "Adaptive-RAG: Learning to adapt retrieval-augmented large language models through question complexity",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2403.14403",
+    "code_url": "https://github.com/starsuzi/Adaptive-RAG",
+    "group": "l1",
+    "level": "L1",
+    "tags": [
+      "acquisition"
+    ],
+    "survey_location": "2.3; Table 4",
+    "summary": "Routes questions to retrieval strategies according to estimated complexity.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "crag",
+    "name": "CRAG",
+    "title": "Corrective Retrieval Augmented Generation",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2401.15884",
+    "code_url": "",
+    "group": "l1",
+    "level": "L1",
+    "tags": [
+      "acquisition"
+    ],
+    "survey_location": "2.3; Table 4",
+    "summary": "Uses retrieval-quality assessment to select corrective actions in an authored workflow.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "rqrag",
+    "name": "RQ-RAG",
+    "title": "RQ-RAG: Learning to refine queries for retrieval augmented generation",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2404.00610",
+    "code_url": "https://github.com/chanchimin/RQ-RAG",
+    "group": "l1",
+    "level": "L1",
+    "tags": [
+      "acquisition"
+    ],
+    "survey_location": "2.3; Table 4",
+    "summary": "Optimizes query refinement without making a learned component synonymous with a learned agent policy.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "react",
+    "name": "ReAct",
+    "title": "ReAct: Synergizing reasoning and acting in language models",
+    "year": 2022,
+    "paper_url": "https://arxiv.org/abs/2210.03629",
+    "code_url": "",
+    "group": "boundary",
+    "level": "L1/L2 (prompted variant)",
+    "tags": [
+      "planning",
+      "acquisition"
+    ],
+    "survey_location": "2.3; Table 4",
+    "summary": "Interleaves reasoning, actions, and observations; a prompted variant is a boundary case in this taxonomy.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "searcho1",
+    "name": "Search-o1",
+    "title": "Search-o1: Agentic search-enhanced large reasoning models",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2501.05366",
+    "code_url": "https://github.com/RUC-NLPIR/Search-o1",
+    "group": "boundary",
+    "level": "L1/L2",
+    "tags": [
+      "planning",
+      "acquisition"
+    ],
+    "survey_location": "2.3; Table 5",
+    "summary": "Adds search to a reasoning model through prompting, without task-specific retrieval-policy training.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "searchr1",
+    "name": "Search-R1",
+    "title": "Search-R1: Training LLMs to reason and leverage search engines with reinforcement learning",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2503.09516",
+    "code_url": "https://github.com/PeterGriffinJin/Search-R1",
+    "group": "l2",
+    "level": "L2",
+    "tags": [
+      "acquisition",
+      "rl"
+    ],
+    "survey_location": "2.4; Table 5",
+    "summary": "Learns to invoke search during reasoning with reinforcement learning and answer-based rewards.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "r1searcher",
+    "name": "R1-Searcher",
+    "title": "R1-searcher: Incentivizing the search capability in LLMs via reinforcement learning",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2503.05592",
+    "code_url": "",
+    "group": "l2",
+    "level": "L2",
+    "tags": [
+      "acquisition",
+      "rl"
+    ],
+    "survey_location": "2.4; Table 5",
+    "summary": "Uses staged reinforcement learning to encourage effective search use.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "research",
+    "name": "ReSearch",
+    "title": "ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2503.19470",
+    "code_url": "",
+    "group": "l2",
+    "level": "L2",
+    "tags": [
+      "acquisition",
+      "rl"
+    ],
+    "survey_location": "2.4; Table 5",
+    "summary": "Treats search as an action within the reasoning trajectory.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "zerosearch",
+    "name": "ZeroSearch",
+    "title": "ZeroSearch: Incentivize the search capability of LLMs without searching",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2505.04588",
+    "code_url": "",
+    "group": "l2",
+    "level": "L2",
+    "tags": [
+      "acquisition",
+      "rl",
+      "data"
+    ],
+    "survey_location": "2.4; Table 5",
+    "summary": "Trains search behavior against a simulated retrieval model, reducing dependence on live engines during training.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "deepretrieval",
+    "name": "DeepRetrieval",
+    "title": "DeepRetrieval: Hacking real search engines and retrievers with large language models via reinforcement learning",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2503.00223",
+    "code_url": "https://github.com/pat-jj/DeepRetrieval",
+    "group": "l2",
+    "level": "L2 in Table 5",
+    "tags": [
+      "acquisition",
+      "rl"
+    ],
+    "survey_location": "2.4; Table 5",
+    "summary": "Studies reward-driven query generation for search engines and retrievers.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "iker",
+    "name": "IKEA",
+    "title": "Reinforced internal-external knowledge synergistic reasoning for efficient adaptive search agent",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2505.07596",
+    "code_url": "",
+    "group": "l2",
+    "level": "L2",
+    "tags": [
+      "acquisition",
+      "rl"
+    ],
+    "survey_location": "2.4; Table 5",
+    "summary": "Learns when external search is needed relative to the model's internal knowledge.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "deepdiver",
+    "name": "DeepDiver",
+    "title": "DeepDiver: Adaptive Search Intensity Scaling via Open-Web Reinforcement Learning",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2505.24332",
+    "code_url": "",
+    "group": "l2",
+    "level": "L2",
+    "tags": [
+      "acquisition",
+      "rl"
+    ],
+    "survey_location": "2.4; Table 5",
+    "summary": "Adapts search intensity to question difficulty.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "webdance",
+    "name": "WebDancer",
+    "title": "WebDancer: Towards autonomous information seeking agency",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2505.22648",
+    "code_url": "https://github.com/Alibaba-NLP/DeepResearch",
+    "group": "l2",
+    "level": "L2",
+    "tags": [
+      "acquisition",
+      "sft",
+      "rl"
+    ],
+    "survey_location": "2.4; Table 5",
+    "summary": "Combines trajectory construction, supervised fine-tuning, and reinforcement learning for information seeking.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "websailor",
+    "name": "WebSailor",
+    "title": "WebSailor: Navigating super-human reasoning for web agent",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2507.02592",
+    "code_url": "",
+    "group": "l2",
+    "level": "L2-oriented search",
+    "tags": [
+      "planning",
+      "acquisition",
+      "rl"
+    ],
+    "survey_location": "2.4; Table 6",
+    "summary": "Studies difficult web information seeking with synthetic tasks and agent training.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "openseeker",
+    "name": "OpenSeeker",
+    "title": "OpenSeeker: Democratizing frontier search agents by fully open-sourcing training data",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2603.15594",
+    "code_url": "",
+    "group": "l2",
+    "level": "L2-oriented search",
+    "tags": [
+      "acquisition",
+      "sft",
+      "data"
+    ],
+    "survey_location": "4.3; 4.6",
+    "summary": "Provides open training data for frontier search agents and an example of supervised policy learning.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "storm",
+    "name": "STORM",
+    "title": "Assisting in writing Wikipedia-like articles from scratch with large language models",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2402.14207",
+    "code_url": "",
+    "group": "l3",
+    "level": "L3w",
+    "tags": [
+      "planning",
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "2.1; 2.5; Table 3",
+    "summary": "Produces organized, grounded articles through perspective-driven research and an authored writing workflow.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "autosurvey",
+    "name": "AutoSurvey",
+    "title": "AutoSurvey: Large language models can automatically write surveys",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2406.10252",
+    "code_url": "https://github.com/AutoSurveys/AutoSurvey",
+    "group": "l3",
+    "level": "L3w",
+    "tags": [
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "2.1; 2.5; Table 3",
+    "summary": "Automates survey writing through retrieval and structured generation; report output does not imply learned control.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "webthinker",
+    "name": "WebThinker",
+    "title": "WebThinker: Empowering large reasoning models with deep research capability",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2504.21776",
+    "code_url": "https://github.com/RUC-NLPIR/WebThinker",
+    "group": "l3",
+    "level": "L3p",
+    "tags": [
+      "planning",
+      "acquisition",
+      "synthesis",
+      "rl"
+    ],
+    "survey_location": "2.5; Table 3",
+    "summary": "Interleaves web exploration and report drafting, with training for research tool use.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "webweaver",
+    "name": "WebWeaver",
+    "title": "WebWeaver: Structuring web-scale evidence with dynamic outlines for open-ended deep research",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2509.13312",
+    "code_url": "",
+    "group": "l3",
+    "level": "L3p in Table 3",
+    "tags": [
+      "planning",
+      "memory",
+      "synthesis"
+    ],
+    "survey_location": "2.5; Table 3",
+    "summary": "Organizes web evidence through dynamic outlines for open-ended report generation.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "openscholar",
+    "name": "OpenScholar",
+    "title": "OpenScholar: Synthesizing scientific literature with retrieval-augmented LMs",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2411.14199",
+    "code_url": "",
+    "group": "l3",
+    "level": "Report synthesis; authority not assigned here",
+    "tags": [
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "2.5; 3.5",
+    "summary": "Synthesizes scientific literature with retrieval grounding and citations.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "surveyx",
+    "name": "SurveyX",
+    "title": "SurveyX: Academic survey automation via large language models",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2502.14776",
+    "code_url": "",
+    "group": "l3",
+    "level": "Report synthesis; authority not assigned here",
+    "tags": [
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "2.5",
+    "summary": "Provides an academic survey-generation workflow for studying long-form synthesis.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "team2025tongyi",
+    "name": "Tongyi DeepResearch",
+    "title": "Tongyi deepresearch technical report",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2510.24701",
+    "code_url": "",
+    "group": "l3",
+    "level": "Research agent; consult the reported configuration",
+    "tags": [
+      "planning",
+      "acquisition",
+      "synthesis",
+      "rl",
+      "distillation"
+    ],
+    "survey_location": "2.5; 4.5",
+    "summary": "Technical report covering training and inference for open research agents.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "aiscientist",
+    "name": "The AI Scientist",
+    "title": "The AI scientist: Towards fully automated open-ended scientific discovery",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2408.06292",
+    "code_url": "https://github.com/SakanaAI/AI-Scientist",
+    "group": "l4",
+    "level": "L4w",
+    "tags": [
+      "planning",
+      "synthesis"
+    ],
+    "survey_location": "2.6; Table 3",
+    "summary": "Connects idea generation, computational experiments, and writing in an authored scientific workflow.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "aiscientistv2",
+    "name": "The AI Scientist-v2",
+    "title": "The AI Scientist-v2: Workshop-level automated scientific discovery via agentic tree search",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2504.08066",
+    "code_url": "https://github.com/SakanaAI/AI-Scientist-v2",
+    "group": "l4",
+    "level": "L4-oriented scientific workflow",
+    "tags": [
+      "planning",
+      "synthesis"
+    ],
+    "survey_location": "2.6",
+    "summary": "Uses agentic tree search for automated scientific experimentation; novelty still requires external validation.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "aicoscientist",
+    "name": "AI Co-Scientist",
+    "title": "Towards an AI co-scientist",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2502.18864",
+    "code_url": "",
+    "group": "l4",
+    "level": "L4w",
+    "tags": [
+      "planning",
+      "synthesis"
+    ],
+    "survey_location": "2.6; Table 3",
+    "summary": "Coordinates agents for hypothesis generation and refinement; scientific claims need domain validation.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null,
+    "current_title": "Accelerating scientific discovery with Co-Scientist",
+    "metadata_note": "The survey cites this work as “Towards an AI co-scientist”. The same arXiv record is now titled “Accelerating scientific discovery with Co-Scientist”."
+  },
+  {
+    "id": "coscientist",
+    "name": "Coscientist",
+    "title": "Autonomous chemical research with large language models",
+    "year": 2023,
+    "paper_url": "https://doi.org/10.1038/s41586-023-06792-0",
+    "code_url": "https://github.com/gomesgroup/coscientist",
+    "group": "l4",
+    "level": "L4-oriented chemical experimentation",
+    "tags": [
+      "planning",
+      "acquisition"
+    ],
+    "survey_location": "2.6; 7.1",
+    "summary": "Links language-model planning and tool use to physical chemical experimentation.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "stella",
+    "name": "STELLA",
+    "title": "STELLA: Self-evolving LLM agent for biomedical research",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2507.02004",
+    "code_url": "",
+    "group": "l4",
+    "level": "Scientific research component; no blanket level assignment",
+    "tags": [
+      "memory",
+      "planning"
+    ],
+    "survey_location": "7.1",
+    "summary": "Studies agents that expand their tool capabilities for biomedical research.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "popper",
+    "name": "Popper",
+    "title": "Automated hypothesis validation with agentic sequential falsifications",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2502.09858",
+    "code_url": "",
+    "group": "l4",
+    "level": "Hypothesis-validation component",
+    "tags": [
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "6.4; 7.1",
+    "summary": "Uses sequential falsification to test hypotheses rather than treating plausible generation as validation.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "agentrxiv",
+    "name": "AgentRxiv",
+    "title": "AgentRxiv: Towards collaborative autonomous research",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2503.18102",
+    "code_url": "",
+    "group": "l4",
+    "level": "Collaborative research infrastructure",
+    "tags": [
+      "memory",
+      "synthesis"
+    ],
+    "survey_location": "3.4; 7.1",
+    "summary": "Explores a shared research repository through which agents can build on previous work.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "researchtown",
+    "name": "ResearchTown",
+    "title": "ResearchTown: Simulator of human research community",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2412.17767",
+    "code_url": "",
+    "group": "l4",
+    "level": "Research-community simulation",
+    "tags": [
+      "planning",
+      "synthesis"
+    ],
+    "survey_location": "3.2; 7.1",
+    "summary": "Models interactions in a scientific community as a setting for research agents.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "leasttomost",
+    "name": "Least-to-most prompting",
+    "title": "Least-to-most prompting enables complex reasoning in large language models",
+    "year": 2022,
+    "paper_url": "https://arxiv.org/abs/2205.10625",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "planning"
+    ],
+    "survey_location": "3.2",
+    "summary": "Orders simpler subproblems before harder ones so intermediate solutions can support later steps.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "rewoo",
+    "name": "ReWOO",
+    "title": "ReWOO: Decoupling reasoning from observations for efficient augmented language models",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2305.18323",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "planning",
+      "acquisition"
+    ],
+    "survey_location": "3.2",
+    "summary": "Separates planning from tool observations to reduce repeated reasoning overhead.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "manusearch",
+    "name": "ManuSearch",
+    "title": "ManuSearch: Democratizing deep search in large language models with a transparent and open multi-agent framework",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2505.18105",
+    "code_url": "https://github.com/RUCAIBox/ManuSearch",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "planning",
+      "acquisition"
+    ],
+    "survey_location": "3.2",
+    "summary": "Uses a role-specialized multi-agent framework for deep search.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "cove",
+    "name": "Chain-of-Verification (CoVe)",
+    "title": "Chain-of-Verification reduces hallucination in large language models",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2309.11495",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "acquisition",
+      "synthesis"
+    ],
+    "survey_location": "3.2; 3.3",
+    "summary": "Plans and answers verification questions independently before revising a response.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "memgpt",
+    "name": "MemGPT",
+    "title": "MemGPT: towards LLMs as operating systems.",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2310.08560",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "memory"
+    ],
+    "survey_location": "3.4",
+    "summary": "Organizes memory across context and external storage, using an operating-system-inspired design.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "mem0",
+    "name": "Mem0",
+    "title": "Mem0: Building production-ready AI agents with scalable long-term memory",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2504.19413",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "memory"
+    ],
+    "survey_location": "3.4",
+    "summary": "Studies scalable long-term memory for agents.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "arigraph",
+    "name": "AriGraph",
+    "title": "AriGraph: Learning knowledge graph world models with episodic memory for LLM agents",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2407.04363",
+    "code_url": "https://github.com/AIRI-Institute/AriGraph",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "memory",
+      "planning"
+    ],
+    "survey_location": "3.4",
+    "summary": "Combines a knowledge-graph world model with episodic memory for agent interaction.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "cranimem",
+    "name": "CraniMem",
+    "title": "CraniMem: Cranial Inspired Gated and Bounded Memory for Agentic Systems",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2603.15642",
+    "code_url": "https://github.com/PearlMody05/CraniMEM",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "memory"
+    ],
+    "survey_location": "3.4",
+    "summary": "Explores gated and bounded retention as a memory-management mechanism.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "resum",
+    "name": "ReSum",
+    "title": "ReSum: Unlocking long-horizon search intelligence via context summarization",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2509.13313",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "memory",
+      "context",
+      "rl"
+    ],
+    "survey_location": "3.4; 4.6",
+    "summary": "Summarizes interaction history to continue research beyond a single context window.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "agentfold",
+    "name": "AgentFold",
+    "title": "AgentFold: Long-Horizon Web Agents with Proactive Context Management",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2510.24699",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "memory",
+      "context"
+    ],
+    "survey_location": "3.4; 4.6",
+    "summary": "Uses proactive context folding for long-horizon web interaction.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "webwatcher",
+    "name": "WebWatcher",
+    "title": "WebWatcher: Breaking new frontier of vision-language deep research agent",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2508.05748",
+    "code_url": "",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "acquisition",
+      "multimodal"
+    ],
+    "survey_location": "3.3; 7.3",
+    "summary": "Extends research agents to visually grounded web evidence and interaction.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "safe",
+    "name": "SAFE / LongFact",
+    "title": "Long-form factuality in large language models",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2403.18802",
+    "code_url": "https://github.com/google-deepmind/long-form-factuality",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "synthesis",
+      "evaluation"
+    ],
+    "survey_location": "3.5; 6.5",
+    "summary": "Breaks long-form responses into factual claims and verifies them through search.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "deepreporter",
+    "name": "Deep-Reporter",
+    "title": "Deep-Reporter: Deep Research for Grounded Multimodal Long-Form Generation",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2604.10741",
+    "code_url": "https://github.com/fangda-ye/Deep-Report",
+    "group": "capabilities",
+    "level": "",
+    "tags": [
+      "synthesis",
+      "multimodal"
+    ],
+    "survey_location": "7.3",
+    "summary": "Studies grounded multimodal long-form generation, including attribution to visual evidence.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "webshaper",
+    "name": "WebShaper",
+    "title": "WebShaper: Agentically data synthesizing via information-seeking formalization",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2507.15061",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "data",
+      "acquisition"
+    ],
+    "survey_location": "4.3",
+    "summary": "Formalizes information-seeking tasks for synthetic training-data construction.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "agentfrontier",
+    "name": "AgentFrontier",
+    "title": "AgentFrontier: Expanding the Capability Frontier of LLM Agents with ZPD-Guided Data Synthesis",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2510.24695",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "data"
+    ],
+    "survey_location": "4.3",
+    "summary": "Targets data synthesis near an agent's capability frontier.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "envscaling",
+    "name": "AgentScaler / environment scaling",
+    "title": "Towards general agentic intelligence via environment scaling",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2509.13311",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "data",
+      "acquisition"
+    ],
+    "survey_location": "4.3",
+    "summary": "Scales the diversity of interaction environments used to train agents.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "grpo",
+    "name": "DeepSeekMath / GRPO",
+    "title": "DeepSeekMath: Pushing the limits of mathematical reasoning in open language models",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2402.03300",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "rl"
+    ],
+    "survey_location": "4.4",
+    "summary": "Introduces group-relative policy optimization, a training ingredient used by later search agents.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "stepsearch",
+    "name": "StepSearch",
+    "title": "StepSearch: Igniting LLMs search ability via step-wise proximal policy optimization",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2505.15107",
+    "code_url": "https://github.com/Zillwang/StepSearch",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "rl",
+      "acquisition"
+    ],
+    "survey_location": "4.4",
+    "summary": "Studies step-wise optimization and feedback for search behavior.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "asearcher",
+    "name": "ASearcher",
+    "title": "Beyond ten turns: Unlocking long-horizon agentic search with large-scale asynchronous RL",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2508.07976",
+    "code_url": "https://github.com/inclusionAI/ASearcher",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "rl",
+      "planning"
+    ],
+    "survey_location": "4.4",
+    "summary": "Uses large-scale asynchronous reinforcement learning for long interaction horizons.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "retool",
+    "name": "ReTool",
+    "title": "ReTool: Reinforcement learning for strategic tool use in LLMs",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2504.11536",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "rl",
+      "acquisition"
+    ],
+    "survey_location": "3.3; 4.4",
+    "summary": "Learns strategic use of tools during reasoning.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "gkd",
+    "name": "On-policy distillation",
+    "title": "On-policy distillation of language models: Learning from self-generated mistakes",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2306.13649",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "distillation"
+    ],
+    "survey_location": "4.5",
+    "summary": "Trains a student on its own sampled outputs under teacher feedback.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "browseconf",
+    "name": "BrowseConf",
+    "title": "BrowseConf: Confidence-guided test-time scaling for web agents",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2510.23458",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "inference",
+      "acquisition"
+    ],
+    "survey_location": "4.6",
+    "summary": "Allocates additional inference effort using confidence signals for web agents.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "iterresearch",
+    "name": "IterResearch",
+    "title": "IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2511.07327",
+    "code_url": "https://github.com/Chen-GX/IterResearch",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "inference",
+      "memory",
+      "planning"
+    ],
+    "survey_location": "4.6",
+    "summary": "Studies interaction scaling and repeated reconstruction of research context.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "evolvesearch",
+    "name": "EvolveSearch",
+    "title": "EvolveSearch: An iterative self-evolving search agent",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2505.22501",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "data",
+      "sft",
+      "rl"
+    ],
+    "survey_location": "7.2",
+    "summary": "Uses an iterative self-evolving loop for search-agent improvement.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "openseekerv2",
+    "name": "OpenSeeker-v2",
+    "title": "OpenSeeker-v2: Pushing the Limits of Search Agents with Informative and High-Difficulty Trajectories",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2605.04036",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "data",
+      "sft"
+    ],
+    "survey_location": "7.2",
+    "summary": "Focuses on informative and difficult trajectories for improving search agents.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "offseeker",
+    "name": "OffSeeker",
+    "title": "OffSeeker: Online Reinforcement Learning Is Not All You Need for Deep Research Agents",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2601.18467",
+    "code_url": "",
+    "group": "optimization",
+    "level": "",
+    "tags": [
+      "sft",
+      "rl"
+    ],
+    "survey_location": "4.6; 7.4",
+    "summary": "Examines offline training as an alternative to online reinforcement learning for research agents.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "simpleqa",
+    "name": "SimpleQA",
+    "title": "Measuring short-form factuality in large language models",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2411.04368",
+    "code_url": "https://github.com/openai/simple-evals",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "answer"
+    ],
+    "survey_location": "5.3",
+    "summary": "Measures short-form factual question answering; it does not certify research-report quality.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "multihoprag",
+    "name": "MultiHop-RAG",
+    "title": "MultiHop-RAG: Benchmarking retrieval-augmented generation for multi-hop queries",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2401.15391",
+    "code_url": "https://github.com/yixuantt/MultiHop-RAG",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "answer"
+    ],
+    "survey_location": "5.3",
+    "summary": "Evaluates retrieval and answering over questions that require multiple evidence sources.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "gaia",
+    "name": "GAIA",
+    "title": "GAIA: a benchmark for general AI assistants",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2311.12983",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "search"
+    ],
+    "survey_location": "5.3",
+    "summary": "Tests real-world questions requiring reasoning, tool use, and often web or multimodal interaction.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "webarena",
+    "name": "WebArena",
+    "title": "WebArena: A realistic web environment for building autonomous agents",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2307.13854",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "search"
+    ],
+    "survey_location": "5.2; 5.3",
+    "summary": "Provides reproducible web environments and tasks with executable success conditions.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "browsecomp",
+    "name": "BrowseComp",
+    "title": "BrowseComp: A simple yet challenging benchmark for browsing agents",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2504.12516",
+    "code_url": "https://github.com/openai/simple-evals",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "search"
+    ],
+    "survey_location": "5.3",
+    "summary": "Tests difficult web fact finding through checkable answers.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "browsecompzh",
+    "name": "BrowseComp-ZH",
+    "title": "BrowseComp-ZH: Benchmarking web browsing ability of large language models in Chinese",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2504.19314",
+    "code_url": "https://github.com/PALIN2018/BrowseComp-ZH",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "search"
+    ],
+    "survey_location": "5.3",
+    "summary": "Evaluates challenging Chinese-language web browsing and information seeking.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "browsecompplus",
+    "name": "BrowseComp-Plus",
+    "title": "BrowseComp-Plus: A more fair and transparent evaluation benchmark of deep-research agent",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2508.06600",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "search"
+    ],
+    "survey_location": "5.3",
+    "summary": "Offers a more controlled browsing evaluation setting and studies confidence calibration.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "hle",
+    "name": "Humanity's Last Exam",
+    "title": "Humanity's last exam",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2501.14249",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "answer"
+    ],
+    "survey_location": "5.3",
+    "summary": "Tests expert-level cross-disciplinary questions; high scores alone do not demonstrate autonomous discovery.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "deepsearchqa",
+    "name": "DeepSearchQA",
+    "title": "DeepSearchQA: Bridging the Comprehensiveness Gap for Deep Research Agents",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2601.20975",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "search"
+    ],
+    "survey_location": "5.3",
+    "summary": "Targets comprehensiveness in multi-step information seeking.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "xbenchds",
+    "name": "xbench",
+    "title": "xbench: Tracking agents productivity scaling with profession-aligned real-world evaluations",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2506.13651",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "search"
+    ],
+    "survey_location": "5.3",
+    "summary": "Includes profession-aligned tasks for evaluating agent productivity and deep search.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "deepresearchbench",
+    "name": "DeepResearch Bench",
+    "title": "Deepresearch bench: A comprehensive benchmark for deep research agents",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2506.11763",
+    "code_url": "https://github.com/Ayanami0730/deep_research_bench",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "report"
+    ],
+    "survey_location": "5.3",
+    "summary": "Evaluates report-oriented research tasks beyond short-answer correctness.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "reportbench",
+    "name": "ReportBench",
+    "title": "ReportBench: Evaluating deep research agents via academic survey tasks",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2508.15804",
+    "code_url": "https://github.com/ByteDance-BandAI/ReportBench",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "report"
+    ],
+    "survey_location": "5.3",
+    "summary": "Uses academic survey tasks to examine report generation and citation faithfulness.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "researchrubrics",
+    "name": "ResearchRubrics",
+    "title": "ResearchRubrics: A benchmark of prompts and rubrics for evaluating deep research agents",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2511.07685",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "report"
+    ],
+    "survey_location": "5.3",
+    "summary": "Provides expert-authored prompts and rubrics for evaluating research reports.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "deepresearchbench2",
+    "name": "DeepResearch Bench II",
+    "title": "DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Reports",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2601.08536",
+    "code_url": "https://github.com/imlrz/DeepResearch-Bench-II",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "report"
+    ],
+    "survey_location": "5.3",
+    "summary": "Uses rubrics derived from expert reports to diagnose research-agent performance.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "liveresearchbench",
+    "name": "LiveResearchBench",
+    "title": "LiveResearchBench: A live benchmark for user-centric deep research in the wild",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2510.14240",
+    "code_url": "https://github.com/SalesforceAIResearch/LiveResearchBench",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "report"
+    ],
+    "survey_location": "5.3",
+    "summary": "Studies user-centric research tasks in a changing, live setting.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "deer",
+    "name": "DEER",
+    "title": "DEER: A Benchmark for Evaluating Deep Research Agents on Expert Report Generation",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2512.17776",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "report"
+    ],
+    "survey_location": "5.3",
+    "summary": "Targets expert report generation with multi-faceted assessment.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "paperbench",
+    "name": "PaperBench",
+    "title": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2504.01848",
+    "code_url": "https://github.com/openai/frontier-evals",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "discovery"
+    ],
+    "survey_location": "5.3",
+    "summary": "Measures replication of machine-learning research; replication is distinct from novel discovery.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "discoverybench",
+    "name": "DiscoveryBench",
+    "title": "DiscoveryBench: Towards data-driven discovery with large language models",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2407.01725",
+    "code_url": "https://github.com/allenai/discoverybench",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "discovery"
+    ],
+    "survey_location": "5.3",
+    "summary": "Evaluates data-driven discovery tasks and their supporting evidence.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "discoveryworld",
+    "name": "DiscoveryWorld",
+    "title": "DiscoveryWorld: A virtual environment for developing and evaluating automated scientific discovery agents",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2406.06769",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "discovery"
+    ],
+    "survey_location": "5.3",
+    "summary": "Provides a virtual environment for scientific investigation and discovery loops.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "rebench",
+    "name": "RE-Bench",
+    "title": "RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2411.15114",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "discovery"
+    ],
+    "survey_location": "5.3",
+    "summary": "Compares agents and human experts on research-engineering tasks under defined budgets.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "astabench",
+    "name": "AstaBench",
+    "title": "AstaBench: Rigorous benchmarking of AI agents with a scientific research suite",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2510.21652",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "discovery"
+    ],
+    "survey_location": "5.3",
+    "summary": "Combines scientific research tasks in an evaluation suite.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "swebench",
+    "name": "SWE-bench",
+    "title": "SWE-Bench: Can language models resolve real-world GitHub issues?",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2310.06770",
+    "code_url": "",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "cross-spectrum"
+    ],
+    "survey_location": "5.3",
+    "summary": "Evaluates repository issue resolution; software-task success is not itself evidence of scientific novelty.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "agentbench",
+    "name": "AgentBench",
+    "title": "AgentBench: Evaluating LLMs as agents",
+    "year": 2024,
+    "paper_url": "https://arxiv.org/abs/2308.03688",
+    "code_url": "https://github.com/THUDM/AgentBench",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "evaluation",
+      "cross-spectrum"
+    ],
+    "survey_location": "5.3",
+    "summary": "Evaluates agents across multiple environments and task types.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "ragsurvey1",
+    "name": "RAG survey",
+    "title": "Retrieval-augmented generation for large language models: A survey",
+    "year": 2023,
+    "paper_url": "https://arxiv.org/abs/2312.10997",
+    "code_url": "",
+    "group": "surveys",
+    "level": "",
+    "tags": [
+      "acquisition"
+    ],
+    "survey_location": "1",
+    "summary": "Provides background on retrieval-augmented generation methods.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "deepsearchsurvey",
+    "name": "Deep search agents survey",
+    "title": "A survey of LLM-based deep search agents: Paradigm, optimization, evaluation, and challenges",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2508.05668",
+    "code_url": "https://github.com/YunjiaXi/Awesome-Search-Agent-Papers",
+    "group": "surveys",
+    "level": "",
+    "tags": [
+      "acquisition",
+      "planning"
+    ],
+    "survey_location": "1; Table 2",
+    "summary": "Reviews deep-search paradigms, optimization, and evaluation.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "xu2025deepresearchsurvey",
+    "name": "Deep research systems survey",
+    "title": "A comprehensive survey of deep research: Systems, methodologies, and applications",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2506.12594",
+    "code_url": "https://github.com/scienceaix/deepresearch",
+    "group": "surveys",
+    "level": "",
+    "tags": [
+      "planning",
+      "synthesis"
+    ],
+    "survey_location": "Table 2",
+    "summary": "Surveys deep research systems, methodologies, and applications.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "huang2025deepresearchagents",
+    "name": "Deep research agents roadmap",
+    "title": "Deep research agents: A systematic examination and roadmap",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2506.18096",
+    "code_url": "https://github.com/WuizaKaseiyo/awesome-deep-research-agent",
+    "group": "surveys",
+    "level": "",
+    "tags": [
+      "planning",
+      "synthesis"
+    ],
+    "survey_location": "Table 2",
+    "summary": "Examines deep research agents and a roadmap for their development.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": "2026-12-05"
+  },
+  {
+    "id": "agenticsciencesurvey",
+    "name": "Agentic science survey",
+    "title": "From AI for science to agentic science: A survey on autonomous scientific discovery",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2508.14111",
+    "code_url": "",
+    "group": "surveys",
+    "level": "",
+    "tags": [
+      "planning",
+      "synthesis"
+    ],
+    "survey_location": "7",
+    "summary": "Reviews autonomous scientific-discovery systems.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  },
+  {
+    "id": "selfevolving",
+    "name": "Self-evolving agents survey",
+    "title": "A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence",
+    "year": 2025,
+    "paper_url": "https://arxiv.org/abs/2507.21046",
+    "code_url": "",
+    "group": "surveys",
+    "level": "",
+    "tags": [
+      "memory",
+      "data"
+    ],
+    "survey_location": "7.2",
+    "summary": "Organizes questions of what, when, how, and where agents can evolve.",
+    "origin": "survey",
+    "link_status": "verified",
+    "verified_on": "2026-12-05",
+    "code_verified_on": null
+  }
+]

@@ -1,0 +1,90 @@
+# Open research directions
+
+[Home](../README.md) · [Capability index](capabilities.md) · [Evaluation guide](evaluation.md)
+
+These directions synthesize Sections 6 and 7 of the [survey](https://doi.org/10.1631/ENG.ITEE.2026.0188). The evaluation suggestions below are proposed ways to investigate the questions, not established standards or new experimental results.
+
+## 1. From grounded reports to verifiable discovery
+
+Report generation combines existing evidence. Scientific discovery additionally requires a claim whose novelty, feasibility, and empirical support can be examined. A system must turn an idea into an executable experiment, analyze the outcome, and revise or reject the hypothesis when the evidence disagrees.
+
+**Questions to study**
+
+- How should an agent search for disconfirming evidence before investing in an experiment?
+- How can novelty assessment distinguish a new expression from a new scientific contribution?
+- Which planning failures prevent promising hypotheses from becoming feasible experiments?
+
+**Useful evidence:** executed experiments, blinded expert assessments, reproducible artifacts, and explicit negative results. Replication success and idea ratings should be reported separately from new discovery.
+
+**Starting points:** [The AI Scientist](catalog.md#aiscientist), [AI Co-Scientist](catalog.md#aicoscientist), [Popper](catalog.md#popper), [DiscoveryWorld](catalog.md#discoveryworld), [PaperBench](catalog.md#paperbench).
+
+## 2. Learnable memory over long investigations
+
+Research agents need to preserve evidence, intermediate plans, failed experiments, and unresolved contradictions. Summarizing a long trajectory is useful, but it can discard details that become important later. Persistent memory also introduces stale information and competing versions of the same claim.
+
+**Questions to study**
+
+- What signals should determine what is stored, retrieved, revised, or forgotten?
+- How can memory retain source provenance and uncertainty after repeated compression?
+- Can an agent reuse experience across tasks without carrying forward incorrect conclusions?
+
+**Useful evidence:** long-horizon tasks with delayed dependencies, controlled changes in facts, source-trace retention, and downstream performance under fixed memory budgets.
+
+**Starting points:** [MemGPT](catalog.md#memgpt), [AriGraph](catalog.md#arigraph), [ReSum](catalog.md#resum), [AgentFold](catalog.md#agentfold), [AgentRxiv](catalog.md#agentrxiv).
+
+## 3. Self-improvement without self-reinforcing errors
+
+An agent can improve through better trajectories, policy updates, distillation, and accumulated research experience. Yet repeated training on its own outputs can reward shortcuts, narrow its task distribution, or amplify unsupported claims. Improving a benchmark score is therefore not sufficient evidence of a healthy self-improvement loop.
+
+**Questions to study**
+
+- Which failures should become training data, and who verifies the resulting corrections?
+- How can evaluation remain independent as the agent learns from its own judgments?
+- When should a system update weights, update memory, or request human review?
+
+**Useful evidence:** held-out task families, independently checked outcomes, iteration-by-iteration error audits, and ablations separating data quality, model changes, and inference budget.
+
+**Starting points:** [EvolveSearch](catalog.md#evolvesearch), [OpenSeeker-v2](catalog.md#openseekerv2), [on-policy distillation](catalog.md#gkd), [self-evolving agents survey](catalog.md#selfevolving).
+
+## 4. Research grounded across modalities
+
+Charts, tables, screenshots, videos, and experimental observations carry information that text-only research can miss. The challenge is not simply accepting image input: an agent must preserve the relationship between a claim and the exact visual evidence that supports it.
+
+**Questions to study**
+
+- How can systems retrieve and cite a specific table cell, chart series, or visual observation?
+- How should cross-modal contradictions and OCR errors be propagated into uncertainty?
+- What memory representations preserve visual context across a long investigation?
+
+**Useful evidence:** claim-to-region attribution checks, adversarial chart/table cases, modality-specific error analysis, and expert assessment of multimodal reports.
+
+**Starting points:** [WebWatcher](catalog.md#webwatcher), [Deep-Reporter](catalog.md#deepreporter), [GAIA](catalog.md#gaia).
+
+## 5. Trust, safety, and human–agent collaboration
+
+Open-web research combines untrusted evidence, tool actions, and claims that people may act on. Scientific workflows add questions of experimental permissions, authorship, and responsibility. Human participation should be designed around the consequences and uncertainty of a decision.
+
+**Questions to study**
+
+- Where should a researcher approve an experimental plan or inspect an uncertain conclusion?
+- How can an agent resist prompt injection while preserving useful external evidence?
+- How should sources, action histories, permissions, and human decisions be recorded for audit?
+- How can citation allocation and source selection avoid amplifying existing scholarly biases?
+
+**Useful evidence:** traceable source-to-claim links, replayable action logs, bounded tool permissions, red-team results, and measured human effort as well as task success.
+
+**Starting points:** [SAFE](catalog.md#safe), the survey's Section 7.4, and [evaluation practices](evaluation.md).
+
+## 6. Capability matched to task and cost
+
+Not every question requires a long research trajectory. The useful target is a system that deploys sufficient capability for the task while controlling latency, tool use, and human verification effort. Under-investigation and unnecessary autonomy should both be measured.
+
+**Questions to study**
+
+- When is an L0/L1 workflow sufficient, and when does a learned search policy materially help?
+- Can confidence guide additional search without rewarding overconfidence or endless browsing?
+- Which capability is the binding constraint when more inference compute stops improving reliability?
+
+**Useful evidence:** quality–cost curves on matched tasks, fixed-backbone comparisons, explicit search/token budgets, and escalation or abstention rates.
+
+**Starting points:** [DeepDiver](catalog.md#deepdiver), [BrowseConf](catalog.md#browseconf), [OffSeeker](catalog.md#offseeker), and the survey's level-aligned evaluation and cost discussion.
