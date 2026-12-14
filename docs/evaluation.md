@@ -140,6 +140,7 @@ The categories below include every benchmark currently indexed with the correspo
 | [MLE-bench](catalog.md#mlebench) | 2025 | Evaluates machine-learning engineering on competition tasks involving data preparation, model training, and experimentation. Public competition outcomes provide a reference for engineering performance. Compute budget, scaffolding, and contamination controls matter; competition success is distinct from novel scientific discovery. |
 | [ResearcherBench](catalog.md#researcherbench) | 2025 | Uses expert-sourced AI research questions spanning technical details, literature reviews, and open consultation. It combines expert-designed rubrics with factual checks of citation support and coverage. This connects the quality of a research answer to both its insight and its evidential grounding. |
 | [AI Idea Bench 2025](catalog.md#aiideabench) | 2025 | Evaluates research ideas using inspired-paper relationships and reference-based quality assessments. It raises questions about knowledge leakage, feasibility, and the distinction between recreating a known idea and proposing a useful new one. Idea ratings should remain separate from subsequent experimental validation. |
+| [SciΠvot](catalog.md#scipivot) · **extended** | 2026 | Tests principal-investigator judgment with 248 decision points from six months of frontier research. Each item comes from a senior researcher correcting an LLM agent, across 26 projects and six disciplines. Frontier models lean toward the original LLM plan, and four of five score below chance. The best model reaches 63.5%; researchers new to the projects reach 73.4%. |
 
 <a id="benchmark-cross-spectrum"></a>
 
@@ -159,6 +160,7 @@ The categories below include every benchmark currently indexed with the correspo
 | --- | --- | --- |
 | [DeepPlanning](catalog.md#deepplanning) · **extended** | 2026 | Tests travel and shopping tasks with information gathering, local constraints, and global resource budgets. Useful for diagnosing planning beyond selecting the next plausible action. |
 | [Agent Planning Benchmark](catalog.md#agentplanningbench) · **extended** | 2026 | Diagnoses plan quality, feedback-conditioned replanning, tool noise, broken tools, and infeasible tasks. Separates weaknesses in planning from downstream execution failures. |
+| [SciΠvot](catalog.md#scipivot) · **extended** | 2026 | Tests principal-investigator judgment with 248 decision points from six months of frontier research. Each item comes from a senior researcher correcting an LLM agent, across 26 projects and six disciplines. Frontier models lean toward the original LLM plan, and four of five score below chance. The best model reaches 63.5%; researchers new to the projects reach 73.4%. |
 
 <a id="benchmark-memory"></a>
 

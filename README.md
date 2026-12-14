@@ -39,7 +39,7 @@ Below are **all systems and scientific components currently indexed in each leve
 | [L1/L2 · Prompted decision makers](docs/level-boundary.md) | Evidence-seeking answer | Which decisions are made during inference, and which policy was trained? | 3 |
 | [L2 · Agentic DeepSearch](docs/level-l2.md) | Evidence-grounded answer | How is the retrieval decision learned, and when is more search useful? | 19 |
 | [L3 · Reports and DeepResearch](docs/level-l3.md) | Coherent research report | How are broad evidence gathering and document-wide synthesis coordinated? | 12 |
-| [L4 · Scientific investigation and discovery](docs/level-l4.md) | Tested new-knowledge claim | Which parts of an idea–experiment–revision cycle are demonstrated? | 21 |
+| [L4 · Scientific investigation and discovery](docs/level-l4.md) | Tested new-knowledge claim | Which parts of an idea–experiment–revision cycle are demonstrated? | 23 |
 
 ### L0 · Static retrieval
 
@@ -104,8 +104,8 @@ The product becomes a coherent research report. A system must decide what the re
 
 The intended product is a tested new-knowledge claim, supported by a cycle of hypothesis formation, experiment design, execution, analysis, and revision. Computational scientists, laboratory assistants, hypothesis generators, and research communities address different portions of this cycle. Useful progress includes making an experiment executable, seeking evidence against an idea, and retaining failed as well as successful investigations for later work.
 
-- **Integrated computational research workflows:** [The AI Scientist](docs/catalog.md#aiscientist) · [The AI Scientist-v2](docs/catalog.md#aiscientistv2) · [Agent Laboratory](docs/catalog.md#agentlab) · [MLR-Copilot](docs/catalog.md#mlrcopilot) · [AI-Researcher](docs/catalog.md#airesearcher) · [Kosmos](docs/catalog.md#kosmos) † · [Empirical Research Assistance (ERA)](docs/catalog.md#era) †.
-- **Hypothesis generation, critique, and falsification:** [AI Co-Scientist](docs/catalog.md#aicoscientist) · [ResearchAgent](docs/catalog.md#researchagent) · [MOOSE-Chem](docs/catalog.md#moosechem) · [VirSci / Virtual Scientists](docs/catalog.md#virsci) † · [Popper](docs/catalog.md#popper).
+- **Integrated computational research workflows:** [The AI Scientist](docs/catalog.md#aiscientist) · [The AI Scientist-v2](docs/catalog.md#aiscientistv2) · [Agent Laboratory](docs/catalog.md#agentlab) · [MLR-Copilot](docs/catalog.md#mlrcopilot) · [AI-Researcher](docs/catalog.md#airesearcher) · [Kosmos](docs/catalog.md#kosmos) † · [Empirical Research Assistance (ERA)](docs/catalog.md#era) † · [Agon](docs/catalog.md#agon) †.
+- **Hypothesis generation, critique, and falsification:** [AI Co-Scientist](docs/catalog.md#aicoscientist) · [ResearchAgent](docs/catalog.md#researchagent) · [MOOSE-Chem](docs/catalog.md#moosechem) · [VirSci / Virtual Scientists](docs/catalog.md#virsci) † · [Popper](docs/catalog.md#popper) · [AutoSR](docs/catalog.md#autosr) †.
 - **Domain tools, laboratory work, and human collaboration:** [Coscientist](docs/catalog.md#coscientist) · [ChemCrow](docs/catalog.md#chemcrow) · [Biomni](docs/catalog.md#biomni) † · [Robin](docs/catalog.md#robin) † · [LabOS](docs/catalog.md#labos) · [STELLA](docs/catalog.md#stella).
 - **Shared research experience and evolving teams:** [AgentRxiv](docs/catalog.md#agentrxiv) · [ResearchTown](docs/catalog.md#researchtown) · [EvoScientist](docs/catalog.md#evoscientist) †.
 
@@ -287,7 +287,7 @@ For a new project, begin with the required research product, identify the planni
 
 <!-- STATS:START -->
 
-**Collection:** 204 resources (164 survey entries + 40 extended readings) · 76 entries with confirmed repository links · 204 primary URLs checked. Most recent primary-link check: **2026-12-05**.
+**Collection:** 208 resources (164 survey entries + 44 extended readings) · 79 entries with confirmed repository links · 208 primary URLs checked. Most recent primary-link check: **2026-12-14**.
 
 <!-- STATS:END -->
 
