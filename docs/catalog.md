@@ -1180,6 +1180,38 @@ Builds a biomedical action environment from tools, databases, and protocols, the
 - **Metadata note:** This entry describes the authors’ 2025 preprint available from the project website.
 - **Level guides:** [L4 · Scientific investigation and discovery](level-l4.md).
 
+<a id="agon"></a>
+
+### Agon (2026)
+
+**Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy**
+
+[Paper](https://arxiv.org/abs/2606.24177) · [Repository](https://github.com/AutoResearch-Factory/Agon)
+
+Runs a research chain from idea to proposal, experiment, and paper, and each step is a generation and review loop. It is built on Prompt Economy: reusable loops replace prompts written for single tasks. The full system uses 18 roles with 230.6 KiB of prompts. The authors report use in more than ten research fields and one 30-day run without human intervention.
+
+- **Classification:** L4w; authored prompt loops reused across research fields.
+- **Tags:** `planning`, `synthesis`, `discovery`.
+- **Coverage:** extended reading beyond the published survey (`community-update`).
+- **Year basis:** first preprint posting; the linked version may contain later revisions.
+- **Level guides:** [L4 · Scientific investigation and discovery](level-l4.md).
+
+<a id="autosr"></a>
+
+### AutoSR (2026)
+
+**AutoSR: Automatic Symbolic Regression by Searching Research States**
+
+[Paper](https://arxiv.org/abs/2608.16876) · [Repository](https://github.com/AutoResearch-Factory/AutoSR)
+
+Searches over research states for symbolic regression. Each state holds a candidate equation, its motivation, computational probes, failed attempts, and an independent review. Proposer and reviewer agents run under progressive-widening MCTS. On cp3-bench, it exactly recovers three problems that 12 published symbolic-regression systems did not solve.
+
+- **Classification:** Equation-discovery workflow; scope is symbolic regression.
+- **Tags:** `planning`, `synthesis`, `discovery`.
+- **Coverage:** extended reading beyond the published survey (`community-update`).
+- **Year basis:** first preprint posting; the linked version may contain later revisions.
+- **Level guides:** [L4 · Scientific investigation and discovery](level-l4.md).
+
 <a id="group-capabilities"></a>
 
 ## Cross-cutting capability methods
@@ -2951,6 +2983,22 @@ Uses agents to inspect task execution and supply intermediate feedback rather th
 - **Tags:** `cross-spectrum`, `evaluation`.
 - **Survey location:** 5.4, 6.4.
 
+<a id="scipivot"></a>
+
+### SciΠvot (2026)
+
+**SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents**
+
+[Paper](https://arxiv.org/abs/2610.21082) · [Repository](https://github.com/AutoResearch-Factory/SciPIvot)
+
+Tests principal-investigator judgment with 248 decision points from six months of frontier research. Each item comes from a senior researcher correcting an LLM agent, across 26 projects and six disciplines. Frontier models lean toward the original LLM plan, and four of five score below chance. The best model reaches 63.5%; researchers new to the projects reach 73.4%.
+
+- **Tags:** `discovery`, `planning`, `evaluation`.
+- **Coverage:** extended reading beyond the published survey (`community-update`).
+- **Reading route:** related to survey section(s) 5; this is a topical mapping, not a claim of citation.
+- **Year basis:** first preprint posting; the linked version may contain later revisions.
+- **Level guides:** [L4 · Scientific investigation and discovery](level-l4.md).
+
 <a id="group-surveys"></a>
 
 ## Related surveys
@@ -3047,5 +3095,21 @@ Examines how scientific agents coordinate researchers, language, code, and physi
 - **Tags:** `planning`, `acquisition`, `synthesis`.
 - **Coverage:** extended reading beyond the published survey (`community-update`).
 - **Reading route:** related to survey section(s) 7.4; this is a topical mapping, not a claim of citation.
+- **Year basis:** first preprint posting; the linked version may contain later revisions.
+- **Level guides:** [L4 · Scientific investigation and discovery](level-l4.md).
+
+<a id="autoresearchsurvey"></a>
+
+### What's Missing in Autonomous Research? (2026)
+
+**What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification**
+
+[Paper](https://doi.org/10.21203/rs.3.rs-10060294/v1)
+
+Codes 56 autonomous research systems on seven axes, such as loop topology, verifier gate scope, and lifecycle coverage. It grades evidence reliability from R1 to R5 and reviews benchmarks and verification. Many systems produce research artifacts. Few systems block weak results before release, and only four gate paper-level claims.
+
+- **Tags:** `planning`, `synthesis`, `evaluation`.
+- **Coverage:** extended reading beyond the published survey (`community-update`).
+- **Reading route:** related to survey section(s) 5, 7.1; this is a topical mapping, not a claim of citation.
 - **Year basis:** first preprint posting; the linked version may contain later revisions.
 - **Level guides:** [L4 · Scientific investigation and discovery](level-l4.md).

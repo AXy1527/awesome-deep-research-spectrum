@@ -13,7 +13,7 @@ Each guide includes **all systems and scientific components currently assigned t
 | [L1/L2 · Prompted decision makers](level-boundary.md) | Evidence-seeking answer | Which decisions are made during inference, and which policy was trained? | 3 |
 | [L2 · Agentic DeepSearch](level-l2.md) | Evidence-grounded answer | How is the retrieval decision learned, and when is more search useful? | 19 |
 | [L3 · Reports and DeepResearch](level-l3.md) | Coherent research report | How are broad evidence gathering and document-wide synthesis coordinated? | 12 |
-| [L4 · Scientific investigation and discovery](level-l4.md) | Tested new-knowledge claim | Which parts of an idea–experiment–revision cycle are demonstrated? | 21 |
+| [L4 · Scientific investigation and discovery](level-l4.md) | Tested new-knowledge claim | Which parts of an idea–experiment–revision cycle are demonstrated? | 23 |
 
 ## Read across levels
 

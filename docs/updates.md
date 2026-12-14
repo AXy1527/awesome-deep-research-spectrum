@@ -6,6 +6,29 @@
 
 This page records additions to the repository. **Extended** means the work is outside the published survey; it does not necessarily mean a more recent publication. Survey backfills fill gaps in the first repository release. Chapter mappings indicate topical relevance only. [Guided reading paths](reading-paths.md) explain how to use these additions.
 
+## 2026-12-14
+
+4 additions: 4 extended readings and 0 survey backfills.
+
+### L4 — Scientific workflows and discovery components
+
+| Resource | Year | Why read it |
+| --- | --- | --- |
+| [Agon](catalog.md#agon) · **extended** | 2026 | Runs a research chain from idea to proposal, experiment, and paper, and each step is a generation and review loop. It is built on Prompt Economy: reusable loops replace prompts written for single tasks. The full system uses 18 roles with 230.6 KiB of prompts. The authors report use in more than ten research fields and one 30-day run without human intervention. |
+| [AutoSR](catalog.md#autosr) · **extended** | 2026 | Searches over research states for symbolic regression. Each state holds a candidate equation, its motivation, computational probes, failed attempts, and an independent review. Proposer and reviewer agents run under progressive-widening MCTS. On cp3-bench, it exactly recovers three problems that 12 published symbolic-regression systems did not solve. |
+
+### Benchmarks and environments
+
+| Resource | Year | Why read it |
+| --- | --- | --- |
+| [SciΠvot](catalog.md#scipivot) · **extended** | 2026 | Tests principal-investigator judgment with 248 decision points from six months of frontier research. Each item comes from a senior researcher correcting an LLM agent, across 26 projects and six disciplines. Frontier models lean toward the original LLM plan, and four of five score below chance. The best model reaches 63.5%; researchers new to the projects reach 73.4%. |
+
+### Related surveys
+
+| Resource | Year | Why read it |
+| --- | --- | --- |
+| [What's Missing in Autonomous Research?](catalog.md#autoresearchsurvey) · **extended** | 2026 | Codes 56 autonomous research systems on seven axes, such as loop topology, verifier gate scope, and lifecycle coverage. It grades evidence reliability from R1 to R5 and reviews benchmarks and verification. Many systems produce research artifacts. Few systems block weak results before release, and only four gate paper-level claims. |
+
 ## 2026-12-05
 
 113 additions: 40 extended readings and 73 survey backfills.

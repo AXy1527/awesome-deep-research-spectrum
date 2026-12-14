@@ -4483,5 +4483,104 @@
     "code_verified_on": "2026-12-05",
     "added_on": "2026-12-05",
     "metadata_note": "This entry describes the authors’ 2025 preprint available from the project website."
+  },
+  {
+    "id": "agon",
+    "name": "Agon",
+    "title": "Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2606.24177",
+    "code_url": "https://github.com/AutoResearch-Factory/Agon",
+    "group": "l4",
+    "level": "L4w; authored prompt loops reused across research fields",
+    "tags": [
+      "planning",
+      "synthesis",
+      "discovery"
+    ],
+    "survey_location": "",
+    "summary": "Runs a research chain from idea to proposal, experiment, and paper, and each step is a generation and review loop. It is built on Prompt Economy: reusable loops replace prompts written for single tasks. The full system uses 18 roles with 230.6 KiB of prompts. The authors report use in more than ten research fields and one 30-day run without human intervention.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-14",
+    "code_verified_on": "2026-12-14",
+    "added_on": "2026-12-14",
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "autosr",
+    "name": "AutoSR",
+    "title": "AutoSR: Automatic Symbolic Regression by Searching Research States",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2608.16876",
+    "code_url": "https://github.com/AutoResearch-Factory/AutoSR",
+    "group": "l4",
+    "level": "Equation-discovery workflow; scope is symbolic regression",
+    "tags": [
+      "planning",
+      "synthesis",
+      "discovery"
+    ],
+    "survey_location": "",
+    "summary": "Searches over research states for symbolic regression. Each state holds a candidate equation, its motivation, computational probes, failed attempts, and an independent review. Proposer and reviewer agents run under progressive-widening MCTS. On cp3-bench, it exactly recovers three problems that 12 published symbolic-regression systems did not solve.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-14",
+    "code_verified_on": "2026-12-14",
+    "added_on": "2026-12-14",
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "scipivot",
+    "name": "SciΠvot",
+    "title": "SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2610.21082",
+    "code_url": "https://github.com/AutoResearch-Factory/SciPIvot",
+    "group": "benchmarks",
+    "level": "",
+    "tags": [
+      "discovery",
+      "planning",
+      "evaluation"
+    ],
+    "survey_location": "",
+    "summary": "Tests principal-investigator judgment with 248 decision points from six months of frontier research. Each item comes from a senior researcher correcting an LLM agent, across 26 projects and six disciplines. Frontier models lean toward the original LLM plan, and four of five score below chance. The best model reaches 63.5%; researchers new to the projects reach 73.4%.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-14",
+    "code_verified_on": "2026-12-14",
+    "added_on": "2026-12-14",
+    "reading_sections": [
+      "5"
+    ],
+    "year_basis": "preprint-first-posted"
+  },
+  {
+    "id": "autoresearchsurvey",
+    "name": "What's Missing in Autonomous Research?",
+    "title": "What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification",
+    "year": 2026,
+    "paper_url": "https://doi.org/10.21203/rs.3.rs-10060294/v1",
+    "code_url": "",
+    "group": "surveys",
+    "level": "",
+    "tags": [
+      "planning",
+      "synthesis",
+      "evaluation"
+    ],
+    "survey_location": "",
+    "summary": "Codes 56 autonomous research systems on seven axes, such as loop topology, verifier gate scope, and lifecycle coverage. It grades evidence reliability from R1 to R5 and reviews benchmarks and verification. Many systems produce research artifacts. Few systems block weak results before release, and only four gate paper-level claims.",
+    "origin": "community-update",
+    "link_status": "verified",
+    "verified_on": "2026-12-14",
+    "code_verified_on": null,
+    "added_on": "2026-12-14",
+    "reading_sections": [
+      "5",
+      "7.1"
+    ],
+    "year_basis": "preprint-first-posted"
   }
 ]
